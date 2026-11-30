@@ -1,13 +1,13 @@
 {
-  "name": "Ghost Studio",
-  "short_name": "Ghost",
-  "description": "Make a beat or import one, record to it, and let Ghost engineer your vocals.",
+  "name": "Wraith",
+  "short_name": "Wraith",
+  "description": "A studio on your phone: make or import a beat, record, and Wraith engineers your vocals.",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#050507",
-  "theme_color": "#050507",
+  "background_color": "#07070b",
+  "theme_color": "#07070b",
   "icons": [
     {
       "src": "icons/icon-192.png",
