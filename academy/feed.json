@@ -227,6 +227,67 @@
      "u": "https://www.gov.uk/business-rates-relief/small-business-rate-relief"
     }
    ]
+  },
+  {
+   "id": "2026-11-30-budget-2026-business-rates",
+   "date": "2026-11-30",
+   "t": "Budget 2026: what changes for business rates",
+   "sub": "Bigger relief for small shops, caf\u00e9s and leisure from April 2027",
+   "why": "Rates are often the cost that decides whether a small occupier can afford a unit. The 28 October 2026 Budget changes who pays nothing on a small shop, caf\u00e9 or gym. Knowing the new thresholds lets you tell an applicant the true cost of occupying, and tell a landlord why a unit may now be easier to let.",
+   "points": [
+    "The Autumn Budget was on 28 October 2026. The rates measures apply in England only, and the government says the details will be set out in regulations and guidance, so check they are in force before quoting them as final.",
+    "From 1 April 2027 until 31 March 2029, small business rate relief for qualifying retail, hospitality and leisure properties gives 100% relief up to \u00a318,000 rateable value, up from \u00a312,000. It then tapers evenly to nothing at \u00a321,000, up from \u00a315,000. Other properties stay on \u00a312,000 and \u00a315,000.",
+    "Bills for retail, hospitality and leisure properties, pubs and live music venues are frozen in real terms for 2027/28 and 2028/29: increases are capped at inflation (CPI). The test is whether the property qualifies on 1 April of each year, and an empty property on that date does not qualify.",
+    "The 2027/28 multipliers announced are 49.7p standard, 44.7p small business, 44.5p standard retail, hospitality and leisure, 39.5p small business retail, hospitality and leisure, and 52.5p for high-value properties. The retail, hospitality and leisure rates sit 5.2p below the others.",
+    "Pubs and live music venues get relief of 35% instead of 15% for 2027/28 and 2028/29, except live music venues with a rateable value of \u00a31m or more. The 1p transitional relief supplement is extended for two more years to help pay for the package.",
+    "Vape shops lose small business rate relief, and vape shops and adult gaming centres lose the lower retail, hospitality and leisure multipliers and the freeze. The government also plans an anti-avoidance rule for business rates after a consultation this winter: that is a proposal, not yet law."
+   ],
+   "say": [
+    "\"From April 2027 a shop or caf\u00e9 with a rateable value up to \u00a318,000 should qualify for full small business rate relief, so on this unit you may pay no rates at all, subject to the regulations being made.\"",
+    "\"The Budget froze rates bills in real terms for retail, hospitality and leisure for two years, which gives your tenant more certainty on costs, and that helps us agree the rent.\""
+   ],
+   "ask": [
+    "Is this your only business property, or do you occupy others?",
+    "What will you use it for: retail, a caf\u00e9, leisure, or something else?",
+    "Do you know the rateable value, or shall I check it on the VOA list for you?",
+    "When would you want to move in, before or after 1 April 2027?"
+   ],
+   "cards": [
+    [
+     "When was the 2026 Autumn Budget?",
+     "28 October 2026."
+    ],
+    [
+     "From April 2027, what rateable value gets 100% small business relief for retail, hospitality and leisure?",
+     "Up to \u00a318,000, tapering to nothing at \u00a321,000."
+    ],
+    [
+     "How long do the new retail, hospitality and leisure thresholds last?",
+     "From 1 April 2027 until 31 March 2029."
+    ],
+    [
+     "What is the 2027/28 standard multiplier?",
+     "49.7p (52.5p for high-value properties)."
+    ],
+    [
+     "Which two uses lose the lower retail, hospitality and leisure multipliers?",
+     "Vape shops and adult gaming centres."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Business rates information letter 8/2026: Budget package and multipliers for 2027/28 (GOV.UK)",
+     "u": "https://www.gov.uk/government/publications/82026-details-of-the-budget-package-and-the-multipliers-for-20272028/82026-details-of-the-budget-package-and-the-multipliers-for-20272028"
+    },
+    {
+     "t": "Budget 2026: Breathing space for today, hope for the future (GOV.UK)",
+     "u": "https://www.gov.uk/government/news/budget-2026-breathing-space-for-today-hope-for-the-future"
+    },
+    {
+     "t": "2026 Budget update: business rates relief for high street businesses (Vickery Holman)",
+     "u": "https://www.vickeryholman.com/news/2026-budget-update-business-rates-relief-for-high-street-businesses/"
+    }
+   ]
   }
  ]
 }
