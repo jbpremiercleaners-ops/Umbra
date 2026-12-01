@@ -288,6 +288,67 @@
      "u": "https://www.vickeryholman.com/news/2026-budget-update-business-rates-relief-for-high-street-businesses/"
     }
    ]
+  },
+  {
+   "id": "2026-12-01-labels-and-how-questions",
+   "date": "2026-12-01",
+   "t": "Labels and 'how' questions in rent talks",
+   "sub": "Chris Voss's negotiation tools, used on the phone",
+   "why": "When an applicant pushes for a lower rent or more rent free, the instinct is to argue or give ground. Labels and calibrated questions, from former FBI negotiator Chris Voss's book Never Split the Difference, let you slow the call down, find the real problem and make them help solve it. They work well on the phone because they rely on words and tone, not body language.",
+   "points": [
+    "A label names the other side's feeling or position out loud. Start with \"It seems like\", \"It sounds like\" or \"It looks like\", not \"I think\", because \"I\" puts people on guard. Then stay silent and let them fill the gap.",
+    "A mirror repeats the last one to three words they said, as a question. Then pause for at least four seconds. It makes people expand on what they meant without you asking.",
+    "Calibrated questions are open questions that start with \"what\" or \"how\", such as \"What is the biggest challenge you face?\" or \"How can we solve this problem?\". Avoid \"why\", which sounds like an accusation and makes people defensive.",
+    "\"How am I supposed to do that?\" is a calibrated way of saying no to a demand without a flat refusal. It invites them to solve your problem. Use it only after you have labelled and listened, never in reply to a fair offer, and say it slowly and calmly, then stop talking.",
+    "An accusation audit lists, before they can, the negative things the other side might think or say about you. Saying them first takes the sting out. Prepare it before the call.",
+    "Aim for \"That's right\", not \"You're right\". Summarise their position until they say \"That's right\": it means they feel understood. \"You're right\" is often just a way to end the conversation."
+   ],
+   "say": [
+    "\"It sounds like the rent is the thing stopping you, rather than the unit itself.\"",
+    "\"You're going to think I'm just here to push the landlord's figure, and that I won't listen. So tell me: what would need to be true for this unit to work for you?\""
+   ],
+   "ask": [
+    "What is the biggest challenge you face in taking on a new unit this year?",
+    "How does this rent compare with what you budgeted for?",
+    "What would make the landlord's figure work for you?",
+    "How am I supposed to take that figure to the landlord when the asking rent is already in line with the market?"
+   ],
+   "cards": [
+    [
+     "How should a label start?",
+     "With \"It seems like\", \"It sounds like\" or \"It looks like\", not \"I\"."
+    ],
+    [
+     "What is a mirror?",
+     "Repeating their last one to three words as a question, then pausing at least four seconds."
+    ],
+    [
+     "Which words start a calibrated question?",
+     "\"What\" or \"how\". Avoid \"why\", which makes people defensive."
+    ],
+    [
+     "When should you not use \"How am I supposed to do that?\"",
+     "Too early, before labelling and listening, or in reply to a fair offer."
+    ],
+    [
+     "Why is \"That's right\" better than \"You're right\"?",
+     "\"That's right\" means they feel understood; \"You're right\" is often a brush-off."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Never Split the Difference: book notes (Graham Mann)",
+     "u": "https://grahammann.net/book-notes/never-split-the-difference-chris-voss"
+    },
+    {
+     "t": "Timing your calibrated question: \"How am I supposed to do that?\" (Black Swan Group)",
+     "u": "https://www.blackswanltd.com/newsletter/timing-your-calibrated-question-how-to-use-how-am-i-supposed-to-do-that-effectively"
+    },
+    {
+     "t": "How to use calibrated questions to negotiate strategically (MasterClass)",
+     "u": "https://www.masterclass.com/articles/how-to-use-calibrated-questions-to-negotiate-strategically"
+    }
+   ]
   }
  ]
 }
