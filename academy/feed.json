@@ -349,6 +349,71 @@
      "u": "https://www.masterclass.com/articles/how-to-use-calibrated-questions-to-negotiate-strategically"
     }
    ]
+  },
+  {
+   "id": "2026-12-02-dilapidations-basics",
+   "date": "2026-12-02",
+   "t": "Dilapidations: what the tenant owes at the end",
+   "sub": "Schedules, the 56-day timetable and the section 18 cap",
+   "why": "Dilapidations decide what a tenant pays when a lease ends, and they can turn a simple move into a long dispute. A tenant who knows the likely bill early can plan, and a landlord who claims fairly gets paid sooner. Knowing the basics lets you spot when someone needs a building surveyor before it is too late.",
+   "points": [
+    "Dilapidations are breaches of the lease's obligations about the condition of the property. RICS groups the items as repair, reinstatement of alterations, legal compliance and decoration.",
+    "A schedule of dilapidations lists the work the landlord says is needed. It can be served during the lease or near the end, and a notice to reinstate alterations may come with it. Work not done by the end date becomes a claim for damages.",
+    "Under the Dilapidations Protocol, the landlord should generally send the schedule and a Quantified Demand within 56 days after the tenancy ends. The tenant should usually respond within 56 days of the Quantified Demand, and the parties should generally meet within 28 days of that response.",
+    "The Quantified Demand is the landlord's likely loss, which is not necessarily the cost of the works. Landlords should not profit from a claim, so it may be lower than the schedule. It can also include lost rent, service charge and possibly irrecoverable VAT.",
+    "Section 18(1) of the Landlord and Tenant Act 1927 caps damages for disrepair at the drop in the value of the landlord's interest. If the building is to be demolished or structurally altered so the repairs would be worthless, no damages are due for them. That is why a diminution valuation by a valuer matters when works will not be done.",
+    "During the lease, if three or more years are left, the Leasehold Property (Repairs) Act 1938 lets the tenant serve a counter-notice within 28 days of a section 146 notice about repairs. The landlord then needs the court's leave to forfeit or claim damages. A photographic schedule of condition attached to the lease at the start can limit the tenant's repair liability."
+   ],
+   "say": [
+    "\"Before you sign, it's worth a photographic schedule of condition attached to the lease. It can limit what you have to put right when you leave.\"",
+    "\"A dilapidations claim is about the landlord's real loss, not just a list of works, so it's worth a building surveyor checking the figures before you agree anything.\""
+   ],
+   "ask": [
+    "What does the lease say about repair, decoration and putting alterations back at the end?",
+    "Was a schedule of condition attached to the lease when it was signed?",
+    "What will the landlord do with the building next: relet it as it is, refurbish it or redevelop it?",
+    "Have you had a schedule or a Quantified Demand yet, and on what date?"
+   ],
+   "cards": [
+    [
+     "How long after the lease ends should the landlord send the Quantified Demand?",
+     "Generally within 56 days, under the Dilapidations Protocol."
+    ],
+    [
+     "How long does the tenant usually have to respond to the Quantified Demand?",
+     "Usually within 56 days of it being sent."
+    ],
+    [
+     "What caps damages for disrepair?",
+     "Section 18(1) of the Landlord and Tenant Act 1927: the drop in the value of the landlord's interest."
+    ],
+    [
+     "What are the four groups of dilapidations items?",
+     "Repair, reinstatement, legal compliance and decoration."
+    ],
+    [
+     "What can limit a tenant's repair liability from the start?",
+     "A photographic schedule of condition attached to the lease."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Landlord and Tenant Act 1927, section 18 (legislation.gov.uk)",
+     "u": "https://www.legislation.gov.uk/ukpga/Geo5/17-18/36/section/18"
+    },
+    {
+     "t": "Pre-Action Protocol for Claims for Damages in relation to the Physical State of Commercial Property at Termination of a Tenancy (the Dilapidations Protocol)",
+     "u": "https://www.justice.gov.uk/courts/procedure-rules/civil/protocol/pre-action-protocol-for-claims-for-damages-in-relation-to-the-physical-state-of-commercial-property-at-termination-of-a-tenancy-the-dilapidations-protocol"
+    },
+    {
+     "t": "RICS consumer guide: Dilapidations in England and Wales",
+     "u": "https://www.rics.org/consumer-guides/dilapidations-england-wales"
+    },
+    {
+     "t": "Leasehold Property (Repairs) Act 1938, section 1 (legislation.gov.uk)",
+     "u": "https://legislation.gov.uk/ukpga/Geo6/1-2/34/section/1/data.html"
+    }
+   ]
   }
  ]
 }
