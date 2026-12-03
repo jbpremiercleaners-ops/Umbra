@@ -414,6 +414,71 @@
      "u": "https://legislation.gov.uk/ukpga/Geo6/1-2/34/section/1/data.html"
     }
    ]
+  },
+  {
+   "id": "2026-12-03-pension-fund-buyers-ssas-sipp",
+   "date": "2026-12-03",
+   "t": "Pension fund buyers: SSAS and SIPP",
+   "sub": "What a business owner's pension can buy, borrow and charge in rent",
+   "why": "Many small shops, offices and units are bought by the owner's own pension scheme, often to lease back to their business. Knowing the rules lets you qualify these buyers quickly and spot a deal that could stall. It also helps you win the instruction when a business owner asks whether this route could work for them.",
+   "points": [
+    "A SIPP or SSAS can generally buy commercial property, subject to the scheme's rules and the provider or trustees accepting it. Investment income and gains are generally tax advantaged, but VAT and Stamp Duty Land Tax may still apply.",
+    "Residential property, a building used or suitable for use as a dwelling, is taxable property for an investment-regulated pension scheme. Buying it is an unauthorised payment, so the member and the scheme administrator face tax. Hotels, care homes and buildings with living space need careful checking.",
+    "A flat is not taxable property in two cases. One is a caretaker's flat lived in by an employee who must live there for the job and is not connected with the member or the employer. The other is a flat used with business premises the scheme owns, lived in by someone not connected with a member, such as the trader running the shop below.",
+    "Any purchase from, sale to or letting to a member, the sponsoring employer or a connected person must be at market value on arm's-length terms. Otherwise HMRC treats it as an unauthorised payment. An independent valuation should normally support it, and where the member's business occupies, a commercial rent must be charged and paid under a proper lease.",
+    "A scheme can borrow up to 50% of the net value of its assets just before the borrowing, counting any existing loans and leaving out the property being bought. For example, \u00a3400,000 of assets with \u00a340,000 already borrowed gives a net value of \u00a3360,000 and room for \u00a3140,000 more. Borrowing over the limit brings a 40% scheme sanction charge on the excess.",
+    "A SSAS can also lend to its sponsoring employer, up to 50% of its net assets, secured by a first legal charge, normally for no more than five years and repaid in equal annual instalments. A SIPP cannot, because it has no sponsoring employer."
+   ],
+   "say": [
+    "\"Your pension can usually buy this unit and let it back to your business, as long as the rent is a proper market rent under a proper lease.\"",
+    "\"Because it's a pension purchase, the price needs to stand up to an independent valuation, so it's worth us agreeing a figure the evidence supports.\""
+   ],
+   "ask": [
+    "Is the purchase going through a SIPP or a SSAS, and who is the provider or trustee we should speak to?",
+    "How much is in the fund, and will the scheme be borrowing to buy?",
+    "Will your own business be the tenant, or will you let it to someone else?",
+    "Is there any living accommodation in the building that the provider will need to look at?"
+   ],
+   "cards": [
+    [
+     "How much can a SIPP or SSAS borrow to buy property?",
+     "Up to 50% of the net value of its assets just before the borrowing, counting existing loans and leaving out the property being bought."
+    ],
+    [
+     "What is the charge on borrowing over the limit?",
+     "A 40% scheme sanction charge on the excess."
+    ],
+    [
+     "What terms must a deal with the member's own business be on?",
+     "Market value, on arm's-length terms, with a commercial rent paid under a proper lease."
+    ],
+    [
+     "When is a flat above a shop not taxable property?",
+     "When it is used with the scheme's business premises and lived in by someone not connected with a member, such as the trader running the shop."
+    ],
+    [
+     "Can a SIPP lend to the member's company?",
+     "No. Only a SSAS can lend to its sponsoring employer: up to 50% of net assets, a first legal charge, normally five years at most."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Pension trustees: investments and tax (GOV.UK)",
+     "u": "https://www.gov.uk/pension-trustees-investments-and-tax"
+    },
+    {
+     "t": "PTM124000 Investments: borrowing (HMRC Pensions Tax Manual)",
+     "u": "https://www.gov.uk/hmrc-internal-manuals/pensions-tax-manual/ptm124000"
+    },
+    {
+     "t": "PTM125200 Taxable property: residential property (HMRC Pensions Tax Manual)",
+     "u": "https://www.gov.uk/hmrc-internal-manuals/pensions-tax-manual/ptm125200"
+    },
+    {
+     "t": "SIPP vs SSAS: investment, property and borrowing rules (Royal London)",
+     "u": "https://adviser.royallondon.com/technical-central/pensions/investment/sipp-vs-ssas-investment-property-and-borrowing-rules/"
+    }
+   ]
   }
  ]
 }
