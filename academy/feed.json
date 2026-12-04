@@ -479,6 +479,63 @@
      "u": "https://adviser.royallondon.com/technical-central/pensions/investment/sipp-vs-ssas-investment-property-and-borrowing-rules/"
     }
    ]
+  },
+  {
+   "id": "2026-12-04-shop-letting-rent-free-ask",
+   "date": "2026-12-04",
+   "t": "A shop tenant asks for rent-free",
+   "sub": "A made-up shop letting where the tenant wants six months free and a break",
+   "why": "Rent-free requests come on almost every small shop letting, and the agent who can do the sums on the phone keeps control of the deal. Tying any incentive to the lease length and the break protects the landlord without losing the tenant. This made-up scenario also shows what the RICS leasing code expects when the tenant has no agent.",
+   "points": [
+    "The call (made up): a hairdresser with no agent rings about a 700 sq ft shop in a Staffordshire market town, asking rent \u00a312,000 a year. She offers to take a 5-year lease with a tenant's break at year 3, if she gets 6 months rent-free for her fit-out.",
+    "Work out the net effective rent before you react. Over 5 years the headline rent is \u00a360,000; 6 months free takes off \u00a36,000, so \u00a354,000 over 5 years is \u00a310,800 a year. If she breaks at year 3 she has paid \u00a330,000 for 3 years, which is \u00a310,000 a year.",
+    "Trade, don't give. Options to put to the landlord: fewer months free; the full rent-free only if she gives up the break or pushes it later; part of the incentive held back until after the break date; or a rent deposit or guarantee in return. Get the landlord's instructions before offering any of these.",
+    "She has no agent, so the RICS Code for Leasing Business Premises applies to how you deal with her. It has been a mandatory professional standard for RICS members in England and Wales since 1 September 2020. An unrepresented party must be told the code exists and must be recommended to get professional advice.",
+    "Agreed terms on a letting must go in written heads of terms marked subject to contract, and the landlord or its agent must make sure they are in place before the first draft lease goes out. They must cover, among other things, any rent-free period or other incentive, any guarantor or rent deposit, and liability for service charge and insurance.",
+    "Close for the next step: a viewing, then a written offer from her setting out rent, length, break, rent-free and what she will put in. Tell her you act for the landlord, so the landlord decides."
+   ],
+   "say": [
+    "\"Six months free on a five-year lease with a break at three works out at about \u00a310,000 a year if you leave at the break, so the landlord will want something back. Would you drop the break, or take the second half of the rent-free after it?\"",
+    "\"I act for the landlord, so I'd recommend you get your own advice, and there's an RICS code on leasing business premises that you're entitled to know about. I'll send you the details.\""
+   ],
+   "ask": [
+    "\"What will the fit-out cost, and what are you putting in yourself?\"",
+    "\"Why the break at year 3: is it the money, or not knowing if the town will work for you?\"",
+    "\"If the landlord can't do six months, what would make the numbers work for you?\"",
+    "\"Would you be able to offer a rent deposit or a personal guarantee?\""
+   ],
+   "cards": [
+    [
+     "What is the net effective rent of \u00a312,000 a year with 6 months free on a 5-year lease?",
+     "\u00a310,800 a year (\u00a354,000 over 5 years)."
+    ],
+    [
+     "Since when has the RICS Code for Leasing Business Premises been mandatory for RICS members?",
+     "1 September 2020, in England and Wales."
+    ],
+    [
+     "What must you do when the other side has no agent under the RICS leasing code?",
+     "Tell them the code exists and recommend they get professional advice."
+    ],
+    [
+     "Who must make sure heads of terms are in place, and by when?",
+     "The landlord or its agent, before the first draft lease goes out."
+    ],
+    [
+     "Name three things the code's heads of terms must cover in a letting like this.",
+     "Any rent-free period or incentive, any guarantor or rent deposit, and liability for service charge and insurance."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "RICS Code for Leasing Business Premises, England and Wales, 1st edition (PDF)",
+     "u": "https://www.rics.org/content/dam/ricsglobal/documents/standards/February_2020_Code_For_Leasing_Business_Premises_England_And_Wales_1st_Edition.pdf"
+    },
+    {
+     "t": "The RICS Code for leasing business premises: what must be done (Charles Russell Speechlys)",
+     "u": "https://www.charlesrussellspeechlys.com/en/insights/quick-reads/102gebc-the-rics-code-for-leasing-business-premises-what-must-be-done-and-what-is-simpl/"
+    }
+   ]
   }
  ]
 }
