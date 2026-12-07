@@ -536,6 +536,71 @@
      "u": "https://www.charlesrussellspeechlys.com/en/insights/quick-reads/102gebc-the-rics-code-for-leasing-business-premises-what-must-be-done-and-what-is-simpl/"
     }
    ]
+  },
+  {
+   "id": "2026-12-07-mees-epc-b-2031-update",
+   "date": "2026-12-07",
+   "t": "MEES: EPC B from 2031, but only for big buildings",
+   "sub": "What the government's 2026 EPC update means for small lets",
+   "why": "Landlords keep hearing that every commercial letting must be EPC B by 2030, and some are panicking or holding back stock. In June 2026 the government changed course: the higher target is now aimed at buildings over 1,000 square metres. Knowing the real rules lets you calm a landlord down, price works properly and keep a letting moving.",
+   "points": [
+    "Today's law is still EPC E. Since 1 April 2018 a landlord cannot grant, renew or extend a non-domestic tenancy below E, and since 1 April 2023 the E minimum applies to all privately rented non-domestic property, even with no change of tenant, unless a valid exemption is registered.",
+    "In its interim response of 18 June 2026 the government said it intends that privately rented non-domestic buildings over 1,000 square metres (about 10,760 sq ft) must reach EPC B from 2031, where cost effective. That is a year later than the 2030 date first proposed, and it only takes effect once secondary legislation passes Parliament. It is a stated intention, not yet law.",
+    "The planned interim step of EPC C by 2027 has been dropped. Buildings of 1,000 square metres or less stay at EPC E, with no set deadline for going further, which covers most small shops, offices and industrial units in Staffordshire.",
+    "The existing escape routes stay. A landlord only has to do improvements that pay back within 7 years in energy savings, proved with three installer quotes. Most exemptions, including the 7-year payback, consent and more than 5% devaluation, last 5 years and only count once registered on the PRS Exemptions Register. They may not pass to a buyer.",
+    "Penalties for letting below E without an exemption are 10% of rateable value (minimum \u00a35,000, maximum \u00a350,000) for a breach under 3 months, and 20% of rateable value (minimum \u00a310,000, maximum \u00a3150,000) for 3 months or more, plus publication. Misleading information can cost up to \u00a35,000.",
+    "Enforcement is set to get tougher. Government factsheets on the Energy Independence Bill, published on 4 November 2026, describe clearer inspection powers for local authorities, a compliance database to spot non-compliant lets and duties to report on enforcement. This is a Bill, not yet law."
+   ],
+   "say": [
+    "\"The headline you've seen about EPC B by 2030 has changed. As things stand the B target is only planned for buildings over 1,000 square metres from 2031, so for a unit this size the legal minimum is still an E.\"",
+    "\"Before we market it, let's check the EPC and the expiry date. If it's an F or G we either do the works that pay back in seven years or register an exemption, because letting it as it is could cost you up to 20% of the rateable value.\""
+   ],
+   "ask": [
+    "Do you have a current EPC for the property, and what band and expiry date does it show?",
+    "Roughly what is the floor area, and is it above or below 1,000 square metres?",
+    "Have you registered any exemption on the PRS Exemptions Register, and when does it run out?",
+    "Are you planning any works before the next letting that could lift the rating?"
+   ],
+   "cards": [
+    [
+     "What is the legal minimum EPC for a commercial letting today?",
+     "EPC E, for new lets since April 2018 and all lets since April 2023, unless exempt."
+    ],
+    [
+     "Which buildings does the planned EPC B target cover, and from when?",
+     "Privately rented non-domestic buildings over 1,000 square metres, from 2031, where cost effective."
+    ],
+    [
+     "What happened to the EPC C by 2027 step?",
+     "The government dropped it in June 2026."
+    ],
+    [
+     "What is the 7-year payback test?",
+     "Only improvements whose energy savings repay their cost within 7 years are required, backed by three installer quotes."
+    ],
+    [
+     "Maximum penalty for letting below E for 3 months or more?",
+     "20% of rateable value, between \u00a310,000 and \u00a3150,000, plus publication."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "GOV.UK: MEES in the non-domestic private rented sector, interim response (June 2026)",
+     "u": "https://www.gov.uk/government/consultations/non-domestic-private-rented-sector-minimum-energy-efficiency-standards-epc-b-implementation/outcome/minimum-energy-efficiency-standards-mees-in-the-non-domestic-private-rented-sector-interim-response"
+    },
+    {
+     "t": "GOV.UK: Non-domestic private rented property minimum energy efficiency standard, landlord guidance",
+     "u": "https://www.gov.uk/guidance/non-domestic-private-rented-property-minimum-energy-efficiency-standard-landlord-guidance"
+    },
+    {
+     "t": "GOV.UK: Energy Independence Bill factsheet, non-domestic MEES enforcement",
+     "u": "https://www.gov.uk/government/publications/energy-independence-bill-factsheets/non-domestic-private-rental-sector-minimum-energy-efficiency-standards-enforcement"
+    },
+    {
+     "t": "Coventry City Council Trading Standards: MEES Regulations 2015 legislation and penalties",
+     "u": "https://www.coventry.gov.uk/trading-standards/minimum-energy-efficiency-standards-mees-regulations-2015-non-domestic/3"
+    }
+   ]
   }
  ]
 }
