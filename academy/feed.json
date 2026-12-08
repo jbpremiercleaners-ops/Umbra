@@ -601,6 +601,67 @@
      "u": "https://www.coventry.gov.uk/trading-standards/minimum-energy-efficiency-standards-mees-regulations-2015-non-domestic/3"
     }
    ]
+  },
+  {
+   "id": "2026-12-08-spin-questions-qualifying-applicants",
+   "date": "2026-12-08",
+   "t": "SPIN questions for qualifying applicants",
+   "sub": "Neil Rackham's four question types, used on an enquiry call",
+   "why": "Most applicants ring about one unit, but what they really need may be bigger, smaller or somewhere else. SPIN questioning, from Neil Rackham's book SPIN Selling, helps you find the real reason they are moving and how much it matters, so you can match them properly and win a viewing. It also cuts down the objections you get later.",
+   "points": [
+    "SPIN came from research by Neil Rackham and Huthwaite, who studied more than 35,000 sales calls by successful salespeople. It stands for Situation, Problem, Implication and Need-payoff questions. It is a flexible framework, not a script: you ask, the buyer does most of the talking.",
+    "Situation questions gather facts, such as where they trade now and how big it is. Ask them sparingly: too many bore the caller and damage your credibility. Do your homework first, for example their website or Companies House, so you don't ask what you could have looked up.",
+    "Problem questions help the caller name what is wrong with where they are now, such as too little space or no loading. Rackham called these statements of problems and dissatisfactions implied needs. Less successful sellers treat them as if they were firm wants.",
+    "Implication questions explore the cost and knock-on effects of the problem, which builds the urgency to move. Need-payoff questions ask how solving it would help, so the applicant states the value in their own words. A firm statement of what they want is an explicit need, and that is when you present the property.",
+    "Rackham found that objections are more often created by the seller than the customer. Skilled sellers get fewer objections because they prevent them: they uncover the needs first and then talk about benefits tied to those needs, rather than reeling off features too early.",
+    "In complex sales, fewer than 10 percent of calls end with a clear yes or no. A call is still a success if it gets an advance: an action the buyer agrees to that moves things forward, such as a viewing or sending accounts. A friendly chat with no next step is only a continuation."
+   ],
+   "say": [
+    "\"Before I tell you about the unit, can I ask a few questions so I only send you things that actually fit?\"",
+    "\"So the problem isn't really the rent, it's that you're turning work away because you can't get a second van in. Shall we book a viewing for Thursday so you can see the yard?\""
+   ],
+   "ask": [
+    "What is it about where you are now that isn't working?",
+    "What happens to the business if you're still there in a year's time?",
+    "How would it help if you had a roller shutter and room out front for the vans?",
+    "What would you need to see on a viewing to be ready to put an offer forward?"
+   ],
+   "cards": [
+    [
+     "What does SPIN stand for?",
+     "Situation, Problem, Implication and Need-payoff questions."
+    ],
+    [
+     "Why ask Situation questions sparingly?",
+     "Too many bore the caller and damage your credibility; research first."
+    ],
+    [
+     "What is an implied need?",
+     "A statement of a problem, difficulty or dissatisfaction, not yet a firm want."
+    ],
+    [
+     "What does a Need-payoff question do?",
+     "Gets the applicant to say how solving the problem would help, in their own words."
+    ],
+    [
+     "What is an advance?",
+     "An action the buyer agrees to that moves the deal forward, such as a viewing."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "How to use SPIN selling in your sales call (The Power of Selling)",
+     "u": "https://saylordotorg.github.io/text_the-power-of-selling/s13-04-how-to-use-spin-selling-in-you.html"
+    },
+    {
+     "t": "The SPIN selling method (HubSpot)",
+     "u": "https://blog.hubspot.com/sales/spin-selling-the-ultimate-guide?afsrc=1"
+    },
+    {
+     "t": "SPIN Selling by Neil Rackham: book summary (SalesBlink, Medium)",
+     "u": "https://medium.com/salesblink/spin-selling-by-niel-rackham-book-summary-f8049c3559f9"
+    }
+   ]
   }
  ]
 }
