@@ -662,6 +662,71 @@
      "u": "https://medium.com/salesblink/spin-selling-by-niel-rackham-book-summary-f8049c3559f9"
     }
    ]
+  },
+  {
+   "id": "2026-12-09-contracting-out-1954-act",
+   "date": "2026-12-09",
+   "t": "Contracting out of the 1954 Act",
+   "sub": "Leases with no right to renew, and how they are set up",
+   "why": "Whether a lease is inside or outside the 1954 Act is one of the first things to agree in heads of terms, and it changes what the tenant is really buying. If the paperwork is done wrong or too late, the landlord can end up with a tenant who has a right to renew. Knowing the steps lets you set the right timetable and warn both sides early.",
+   "points": [
+    "Under Part 2 of the Landlord and Tenant Act 1954, a business tenant occupying for its business usually has a statutory right to renew at the end of the term. The landlord can only refuse a new lease on the limited grounds the Act sets out. A tenancy of six months or less does not normally get this protection.",
+    "Landlord and tenant can agree to contract out, which means the tenant has no statutory right to renew or to stay on when the lease ends. The landlord can offer a new lease but does not have to. Only a lease for a fixed term can be contracted out; a periodic tenancy cannot.",
+    "The steps are in the Regulatory Reform (Business Tenancies) (England and Wales) Order 2003. The landlord serves a warning notice on the tenant, the tenant (or someone it authorises) signs a declaration, and the notice, the declaration and the agreement to contract out are put in or endorsed on the lease.",
+    "If the warning notice is served not less than 14 days before the tenant enters into the lease or becomes contractually bound, a simple declaration is enough. If there is less time, the tenant must make a statutory declaration, which is sworn before an independent solicitor or other person who can take oaths.",
+    "Everything must be done before the tenant is contractually bound, which means before an agreement for lease is exchanged or the lease is completed. In TFS Stores v Designer Retail Outlet Centres (2021), the Court of Appeal held a declaration valid despite minor slips, such as a missing start date, because it still did its essential job. Even so, get it right rather than rely on that.",
+    "Reform is a proposal, not law. The Law Commission's second consultation on business tenancies ran from 16 June to 16 September 2026. It provisionally keeps contracting out but suggests replacing the notice and declaration with wording in the lease itself. No final report has been published yet, so today's rules still apply."
+   ],
+   "say": [
+    "\"The landlord wants this lease outside the 1954 Act, so there is no automatic right to renew at the end. Please make sure your solicitor knows that from the start.\"",
+    "\"If we get the warning notice out at least 14 days before you sign, you can do a simple declaration rather than a sworn one, so let's build that into the timetable.\""
+   ],
+   "ask": [
+    "Is the landlord offering this lease inside or outside the 1954 Act?",
+    "How long a term do you want, and how important is it to you to be able to stay on at the end?",
+    "When do you need to sign or move in, so we can get the warning notice served at least 14 days before?",
+    "Is there going to be an agreement for lease first, or will we go straight to completing the lease?"
+   ],
+   "cards": [
+    [
+     "What does contracting out take away from a business tenant?",
+     "The statutory right to renew and to stay on when the lease ends. The landlord can offer a new lease but does not have to."
+    ],
+    [
+     "Which kind of lease can be contracted out?",
+     "Only a lease for a fixed term. A periodic tenancy cannot be."
+    ],
+    [
+     "When is a simple declaration enough?",
+     "When the warning notice is served not less than 14 days before the tenant signs or becomes contractually bound."
+    ],
+    [
+     "What if there is less than 14 days?",
+     "The tenant must make a statutory declaration, sworn before an independent solicitor or someone who can take oaths."
+    ],
+    [
+     "What has the Law Commission proposed for contracting out?",
+     "Keeping it, but replacing the notice and declaration with wording in the lease itself. It is still only a proposal."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "The Regulatory Reform (Business Tenancies) (England and Wales) Order 2003, Schedule 2",
+     "u": "https://www.legislation.gov.uk/uksi/2003/3096/schedule/2/made"
+    },
+    {
+     "t": "Law Commission: Business tenancies, the right to renew",
+     "u": "https://www.lawcom.gov.uk/project/business-tenancies-the-right-to-renew/"
+    },
+    {
+     "t": "Myerson: Leases, security of tenure and contracting out",
+     "u": "https://www.myerson.co.uk/news-insights-and-events/leases-security-of-tenure-and-contracting-out"
+    },
+    {
+     "t": "Addleshaw Goddard: 1954 Act consultation, contracting out (Chapter 3)",
+     "u": "https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/real-estate/deep-dive-1954-act-consultation-contracting-out-security-tenure-chapter-3-law-commissions-proposals-reform/"
+    }
+   ]
   }
  ]
 }
