@@ -792,6 +792,67 @@
      "u": "https://cms.law/en/gbr/legal-updates/changes-to-rics-code-of-measuring-practice-for-offices-from-1-january-2016"
     }
    ]
+  },
+  {
+   "id": "2026-12-11-office-start-up-rent-deposit",
+   "date": "2026-12-11",
+   "t": "A start-up office tenant and a rent deposit",
+   "sub": "A young company wants an office and the landlord wants security",
+   "why": "Young companies take a lot of small offices, and the deal often stalls on security rather than rent. If you qualify the covenant early and know how a rent deposit works, you can put a fair offer to the landlord instead of losing the tenant to a unit with a softer landlord.",
+   "points": [
+    "The made-up enquiry: a marketing company that has traded for two years rings about an 850 sq ft first-floor office in Newcastle-under-Lyme, asking £8,500 a year on a new lease. The landlord says yes in principle, but wants a director's guarantee or a rent deposit.",
+    "Under the RICS Code for leasing business premises, in force since 1 September 2020, the heads of terms must cover any requirement for a guarantor and/or rent deposit before a draft lease goes out. If the tenant has no property adviser, you must tell them the Code exists and recommend they take professional advice.",
+    "A commercial rent deposit is usually between six and twelve months' rent, depending on the rent, how long a re-let would take and the risk of default. Here, six months is £4,250. Where the landlord has opted to tax, the deposit commonly includes a sum equal to the VAT on the rent, so six months plus VAT would be £5,100. No VAT is payable on the deposit itself, because no supply is made when it is paid.",
+    "The money is usually held in a separate account in the landlord's name, with the tenant still owning it and charging it to the landlord, or it is held on trust for the tenant. The landlord can draw on it for unpaid rent, insurance rent and service charge, or losses from a breach of the lease. It is seen as reasonable to give the tenant notice first so they can put it right.",
+    "When the deposit comes back is a point to negotiate, not a fixed rule. Common triggers are a lawful assignment, the end of the term, a surrender, a break, or the tenant showing it can meet the lease obligations, for example through later accounts.",
+    "The deed's main job is to protect the landlord if the tenant becomes insolvent. It is a collateral agreement under section 28(1) of the Landlord and Tenant (Covenants) Act 1995. If the deed is personal to the original landlord, a buyer of the building needs a new deed and charge, or it is only an unsecured creditor if the tenant fails, so check this when selling an investment."
+   ],
+   "say": [
+    "\"The landlord is happy with you as a tenant, but as the company is two years old he will want some security. Most landlords look for six to twelve months' rent as a deposit. Would six months, held in a separate account and still your money, work better for you than a personal guarantee?\"",
+    "\"If cash flow is the worry, we can ask for the deposit to come back once your accounts show you can comfortably cover the rent. That gives the landlord comfort now and gives you a clear way to get it back.\""
+   ],
+   "ask": [
+    "How long has the company been trading, and can you share the last two years' accounts?",
+    "Would you rather offer a rent deposit or a personal guarantee from a director?",
+    "Have you got a solicitor or property adviser acting for you on this?",
+    "Is the landlord opted to tax, so we know whether the deposit needs to cover VAT?"
+   ],
+   "cards": [
+    [
+     "What range is a commercial rent deposit usually?",
+     "Between six and twelve months' rent."
+    ],
+    [
+     "Is VAT payable when a rent deposit is paid?",
+     "No. No supply is made when the deposit is paid, though an opted landlord often asks for a sum equal to the VAT on the rent."
+    ],
+    [
+     "Since when must heads of terms cover guarantor and rent deposit requirements?",
+     "1 September 2020, under the RICS Code for leasing business premises."
+    ],
+    [
+     "Name three common triggers for returning a rent deposit.",
+     "A lawful assignment, the end of the term, a surrender, a break, or the tenant showing it can meet its obligations."
+    ],
+    [
+     "What is the main job of a rent deposit deed?",
+     "To protect the landlord if the tenant becomes insolvent."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Myerson: Guidance on commercial rent deposits",
+     "u": "https://www.myerson.co.uk/news-insights-and-events/guidance-commercial-rent-deposits"
+    },
+    {
+     "t": "Penningtons Manches Cooper: Why commercial rent deposits are not quite so simple",
+     "u": "https://www.penningtonslaw.com/insights/why-commercial-rent-deposits-are-not-quite-so-simple/"
+    },
+    {
+     "t": "Knight Frank: Don't fall foul of new rules about leasing business premises",
+     "u": "https://knightfrank.co.uk/blog/amp/2020/09/28/dont-fall-foul-of-new-rules-about-leasing-business-premises"
+    }
+   ]
   }
  ]
 }
