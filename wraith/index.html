@@ -421,6 +421,7 @@ body.studio .app { padding: 0; max-width: none; }
 .tbtn.rec { width: 50px; height: 50px; background: rgba(255,69,58,0.16); border-color: rgba(255,69,58,0.55); }
 .tbtn.rec i { width: 20px; height: 20px; border-radius: 50%; background: #ff453a; box-shadow: 0 0 14px rgba(255,69,58,0.6); }
 .tbtn.rec[aria-pressed="true"] { background: #ff453a; animation: recpulse 1.2s ease-in-out infinite; }
+.tbtn.rec.ready { animation: recpulse 1.6s ease-in-out infinite; border-color: #ff453a; }
 .tbtn.rec[aria-pressed="true"] svg { fill: #fff; }
 @keyframes recpulse { 50% { box-shadow: 0 0 0 8px rgba(255,69,58,0.18); } }
 .shell.rec .arr { box-shadow: inset 0 0 0 2px rgba(255,69,58,0.5); }
@@ -2369,7 +2370,7 @@ class Player {
     if (spec.imported) return this.startImported(spec, mode, structure, fromBar, extra, token, resumed);
     this.loading = true;
     await ensureAssets(spec, infosFor(spec, mode, structure), this.ctx.sampleRate, onProgress);
-    await resumed;
+    await Promise.race([resumed, new Promise(r => setTimeout(r, 2500))]);
     this.loading = false;
     if (token !== this.token) return false;
     const bus = this.ctx.createGain(); this.bus = bus;
@@ -2407,7 +2408,7 @@ class Player {
   async startImported(spec, mode, structure, fromBar, extra, token, resumed) {
     this.loading = true;
     const buf = await importBuffer(spec);
-    await resumed;
+    await Promise.race([resumed, new Promise(r => setTimeout(r, 2500))]);
     this.loading = false;
     if (token !== this.token) return false;
     const ctx = this.ctx, bus = ctx.createGain(); this.bus = bus;
@@ -4265,50 +4266,81 @@ function afterBeatChange(replay) {
 }
 
 /* ---------- recording ---------- */
+/* the mic stays open between takes, so every tap after the first starts recording straight away */
+let MICSTREAM = null;
+const micLive = () => !!MICSTREAM && MICSTREAM.getAudioTracks().some(t => t.readyState === 'live' && t.enabled);
+function releaseMic() {
+  if (S.ui.recording) return;
+  if (MICSTREAM) MICSTREAM.getTracks().forEach(t => t.stop());
+  MICSTREAM = null; P.sessionType = null;
+  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) releaseMic(); });
 async function dawRecord() {
   if (S.ui.recording) { dawStopRecord(); return; }
   if (V.busy || S.busy) return;
-  /* wake the audio inside the tap itself: iPhone won't start it after the mic prompt */
-  try { if (!P.ctx) P.ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'interactive' }); P.ctx.resume(); } catch (e) {}
-  Unmute.on();
-  let stream = null;
-  if (MIC !== false && navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
-    const ask = navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
-    try { stream = await Promise.race([ask, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), IN_CLAUDE ? 6000 : 90000))]); MIC = true; }
-    catch (e) { ask.then(st => st.getTracks().forEach(t => t.stop())).catch(() => {}); MIC = IN_CLAUDE ? false : null; }
-  }
-  if (!stream) {
-    if (IN_CLAUDE) { S.sheet = { type: 'nomic' }; render(); }
-    else toast('Wraith needs your microphone. In Safari: aA in the address bar, Website Settings, Microphone, Allow. Then tap record again.');
-    return;
-  }
-  try { if (!localStorage.getItem('ghost.earTip')) { localStorage.setItem('ghost.earTip', '1'); toast('Earphones in, so the beat doesn\'t bleed into your vocal.'); } } catch (e) {}
-  ownSession();
-  const fromBar = S.ui.from || 0;
+  /* iPhone: the audio session has to allow recording before the mic is asked for, or Safari hands over a silent mic */
   P.sessionType = 'play-and-record';
   try { if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; } catch (e) {}
+  if (!micLive()) {
+    if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) {
+      P.sessionType = null;
+      if (IN_CLAUDE) { S.sheet = { type: 'nomic' }; render(); } else toast("This browser can't record. Open Wraith in Safari.");
+      return;
+    }
+    if (P.playing) P.stop();
+    try {
+      MICSTREAM = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
+      MIC = true;
+    } catch (e) {
+      MICSTREAM = null; P.sessionType = null;
+      if (IN_CLAUDE) { MIC = false; S.sheet = { type: 'nomic' }; render(); return; }
+      const nm = e && e.name;
+      toast(nm === 'NotAllowedError' ? 'Safari blocked the mic. Tap aA in the address bar, then Website Settings, Microphone, Allow. Then tap ● again.'
+        : nm === 'NotReadableError' ? 'Another app is using the mic (a call, Voice Memos, Instagram). Close it and tap ● again.'
+        : `The mic didn't start (${nm || 'no reason given'}). Tap ● again.`);
+      return;
+    }
+    /* the permission prompt used up that tap, and iPhone only starts audio inside a tap: so the next tap records */
+    const tr = MICSTREAM.getAudioTracks()[0], sr = tr && tr.getSettings ? tr.getSettings().sampleRate : 0;
+    if (P.ctx && sr && P.ctx.sampleRate !== sr) { try { P.ctx.close(); } catch (e) {} P.ctx = null; }
+    S.ui.micReady = true; render();
+    toast('Mic is on. Tap ● to record.');
+    return;
+  }
+  S.ui.micReady = false;
+  /* everything from here runs inside the tap: wake the audio first */
+  try { if (!P.ctx) P.ctx = new (window.AudioContext || window.webkitAudioContext)({ latencyHint: 'interactive' }); P.ctx.resume(); } catch (e) {}
+  try { if (!localStorage.getItem('ghost.earTip')) { localStorage.setItem('ghost.earTip', '1'); toast('Earphones in, so the beat doesn\'t bleed into your vocal.'); } } catch (e) {}
+  ownSession();
+  const fromBar = S.ui.from || 0, stream = MICSTREAM;
   if (P.playing) P.stop();
   await P.start(S.ses.spec, 'song', shape(), fromBar, null, { countIn: true });
+  if (!P.ctx || P.ctx.state !== 'running') { P.stop(); toast("The audio didn't start. Tap ● again."); render(); return; }
   const ctx = P.ctx, src = ctx.createMediaStreamSource(stream), proc = ctx.createScriptProcessor(4096, 1, 1), chunks = [];
   let firstAt = null;
-  DAW.rec = { env: [], startBar: fromBar, acc: 0, n: 0 };
+  DAW.rec = { env: [], startBar: fromBar, acc: 0, n: 0, peak: 0 };
   const songStart = P.log.length ? P.log[0][0] : P.next;
   proc.onaudioprocess = e => {
     if (firstAt === null) firstAt = e.playbackTime - 4096 / ctx.sampleRate;
     const d = e.inputBuffer.getChannelData(0); chunks.push(d.slice());
+    const R = DAW.rec; if (!R) return;
+    for (let i = 0; i < d.length; i += 8) { const v = Math.abs(d[i]); if (v > R.peak) R.peak = v; }
     if (e.playbackTime < songStart) return;
-    const per = Math.round(ctx.sampleRate * 0.05), R = DAW.rec; if (!R) return;
+    const per = Math.round(ctx.sampleRate * 0.05);
     for (let i = 0; i < d.length; i++) { R.acc += d[i] * d[i]; if (++R.n >= per) { R.env.push(R.acc / R.n); R.acc = 0; R.n = 0; } }
   };
   const sink = ctx.createGain(); sink.gain.value = 0; src.connect(proc); proc.connect(sink).connect(ctx.destination);
   S.rec = { stream, src, proc, chunks, ctx, fromBar, songStart, firstAt: () => firstAt };
   S.ui.recording = true; DAW.sel = null; render();
+  /* if nothing at all comes through after a few seconds, say so while they can still fix it */
+  setTimeout(() => { if (S.ui.recording && DAW.rec && DAW.rec.peak < 1e-4) toast("Wraith isn't hearing the mic. Stop, check Safari's microphone setting (aA, Website Settings), and try again."); }, 4000);
 }
 async function dawStopRecord() {
   const R = S.rec; if (!R) return;
-  S.ui.recording = false; P.stop(); P.sessionType = null;
-  try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
-  R.proc.disconnect(); R.src.disconnect(); R.stream.getTracks().forEach(t => t.stop());
+  const heard = DAW.rec ? DAW.rec.peak : 1;
+  S.ui.recording = false; P.stop();
+  R.proc.disconnect(); R.src.disconnect();
   const total = R.chunks.reduce((a, c) => a + c.length, 0), data = new Float32Array(total);
   let o = 0; R.chunks.forEach(c => { data.set(c, o); o += c.length; });
   const lat = (R.ctx.baseLatency || 0) + (R.ctx.outputLatency || 0);
@@ -4320,6 +4352,7 @@ async function dawStopRecord() {
     x = (await oc.startRendering()).getChannelData(0);
   }
   S.rec = null; DAW.rec = null;
+  if (heard < 1e-4) { toast("That take was silent, so it wasn't saved. Safari gave Wraith a muted mic: check aA, Website Settings, Microphone, then close anything else using the mic."); releaseMic(); render(); return; }
   if (x.length < VSR * 0.6) { toast('That take was too short to keep.'); render(); return; }
   addTake(Float32Array.from(x), 'Take ' + (S.ses.vocal.takes.length + 1), 'song', true, R.fromBar);
   toast('Take saved. Record more, or tap Engineer.');
@@ -4788,7 +4821,7 @@ function prompterHTML(bar) {
 }
 function viewDaw() {
   const ses = S.ses, sp = ses.spec, playing = P.playing && P.mode === 'song', rec = S.ui.recording, vo = ses.vocal, n = vo.takes.length, done = vo.engineered && V.bufs && !V.busy;
-  const sub = rec ? 'Recording' : V.busy ? (S.ui.vmsg || 'Engineering…') : S.ui.loading ? S.ui.loading : playing ? 'Playing' : 'Tap the timeline to move';
+  const sub = rec ? 'Recording' : S.ui.micReady ? 'Mic on: tap ● to record' : V.busy ? (S.ui.vmsg || 'Engineering…') : S.ui.loading ? S.ui.loading : playing ? 'Playing' : 'Tap the timeline to move';
   return `<div class="shell ${DAW.panel ? 'open' : ''} ${rec ? 'rec' : ''}" id="shell">
   <header class="sbar">
     <button class="sicon" data-act="smenu" aria-label="Menu">${ICON2.menu}</button>
@@ -4810,7 +4843,7 @@ function viewDaw() {
   <div class="tport">
     <button class="tbtn" data-act="tstart" aria-label="Back to the start">${ICON2.rew}</button>
     <button class="tbtn play" data-act="tplay" aria-label="${playing ? 'Stop' : 'Play'}" ${rec ? 'disabled' : ''}>${playing ? ICON2.stop : ICON.play}</button>
-    <button class="tbtn rec" data-act="trec" aria-label="${rec ? 'Stop recording' : 'Record'}" aria-pressed="${rec}">${rec ? ICON2.stop : '<i></i>'}</button>
+    <button class="tbtn rec ${S.ui.micReady && !rec ? 'ready' : ''}" data-act="trec" aria-label="${rec ? 'Stop recording' : S.ui.micReady ? 'Mic on. Record' : 'Record'}" aria-pressed="${rec}">${rec ? ICON2.stop : '<i></i>'}</button>
     <div class="tpos"><b id="dpos">${esc(posText(S.ui.from || 0))}</b><small id="dsub">${esc(sub)}</small></div>
     <button class="engbtn ${V.busy ? 'busy' : ''}" data-act="engineer2" ${!n || rec || V.busy ? 'disabled' : ''} aria-label="Engineer my vocals">${V.busy ? '<span class="spin" aria-hidden="true"></span>' : ICON2.spark}<span>${V.busy ? 'Working' : done ? 'Again' : 'Engineer'}</span></button>
   </div>
@@ -5810,7 +5843,7 @@ const Unmute = {
     return 'data:audio/wav;base64,' + btoa(s);
   },
   on() {
-    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+    try { if (navigator.audioSession) navigator.audioSession.type = P.sessionType || 'playback'; } catch (e) {}
     try {
       if (!this.el) { const a = document.createElement('audio'); a.loop = true; a.preload = 'auto'; a.setAttribute('playsinline', ''); a.setAttribute('x-webkit-airplay', 'deny'); a.src = this.src(); a.volume = 0.01; this.el = a; }
       const pr = this.el.play(); if (pr && pr.catch) pr.catch(() => {});
