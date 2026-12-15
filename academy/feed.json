@@ -918,6 +918,71 @@
      "u": "https://consult.justice.gov.uk/law-commission/business-tenancies-consultation-2/"
     }
    ]
+  },
+  {
+   "id": "2026-12-15-fee-objection-laer",
+   "date": "2026-12-15",
+   "t": "When a landlord says your fee is too high",
+   "sub": "Listen, acknowledge, explore, respond, instead of discounting",
+   "why": "Most instructions you pitch for will have a cheaper agent somewhere in the background. If you drop your fee at the first push, you show the client how you might negotiate for them. A simple four-step routine keeps you calm and finds out what the real worry is.",
+   "points": [
+    "LAER is a sales routine trained by Carew International: Listen, Acknowledge, Explore, Respond. The order matters, because you only answer once you know what the objection really is.",
+    "Listen, then pause. Gong studied 67,149 recorded sales demos and found that successful reps pause for longer after an objection, while average reps speed up and talk for about 21 seconds without a break.",
+    "Acknowledging is not agreeing. Show you heard the concern in a few words, and do not apologise for the fee or ask what it needs to be.",
+    "Explore before you defend. Sales trainer Tony Morris suggests asking who they are comparing you to, then who they would choose if every fee were the same. If they would still pick someone else, the fee was not the real problem.",
+    "Respond in pounds, not percentages. Made-up example: on a \u00a3250,000 sale, 1.5% is \u00a33,750 and 1% is \u00a32,500, before VAT. The gap is \u00a31,250, but a price just 2% lower costs the seller \u00a35,000.",
+    "Back it up with evidence, such as a similar unit you let or sold and how you did it. Never promise a price or a rent. If you do move on the fee, get something back, such as sole agency or a quick decision."
+   ],
+   "say": [
+    "\"That's a fair thing to raise. Can I ask who you're comparing us with, and what they've said they'll do for that fee?\"",
+    "\"The difference between us is about \u00a31,250. I can't promise you a figure, but let me show you how we'd go about protecting the price, because a 2% drop would cost you \u00a35,000.\""
+   ],
+   "ask": [
+    "If all the fees were the same, who would you choose, and why?",
+    "Apart from the fee, what matters most to you: the price, the speed or the quality of the tenant or buyer?",
+    "What does the other quote include, and is it for sole agency?",
+    "If we can agree on the fee today, is there anything else that would stop you instructing us?"
+   ],
+   "cards": [
+    [
+     "What does LAER stand for?",
+     "Listen, Acknowledge, Explore, Respond."
+    ],
+    [
+     "What did Gong find successful reps do after an objection?",
+     "They pause for longer, while average reps speed up and talk for about 21 seconds."
+    ],
+    [
+     "Does acknowledging an objection mean agreeing with it?",
+     "No. It only shows you heard the concern."
+    ],
+    [
+     "Which question tests whether the fee is the real problem?",
+     "If every fee were the same, who would you choose?"
+    ],
+    [
+     "On a \u00a3250,000 sale, what is the gap between a 1.5% and a 1% fee, and what does a 2% lower price cost?",
+     "The fee gap is \u00a31,250 before VAT. The lower price costs \u00a35,000."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Selling Power: A simple four-step approach to mastering sales (Carew's LAER)",
+     "u": "https://sellingpower.com/blog/a-simple-four-step-approach-to-mastering-sales"
+    },
+    {
+     "t": "Gong: Handling sales objections, from 67,149 recorded demos",
+     "u": "https://www.gong.io/blog/handling-sales-objections"
+    },
+    {
+     "t": "Estate Agent Today: Tony Morris on why vendors say fees are too expensive",
+     "u": "https://www.estateagenttoday.co.uk/features/2016/4/sales-doctor-why-do-vendors-say-my-fees-are-too-expensive"
+    },
+    {
+     "t": "Property Industry Eye: Why you're getting undercut on fees",
+     "u": "https://propertyindustryeye.com/why-youre-getting-undercut-on-fees-and-what-to-do-about-it/"
+    }
+   ]
   }
  ]
 }
