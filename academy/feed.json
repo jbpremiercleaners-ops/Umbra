@@ -983,6 +983,71 @@
      "u": "https://propertyindustryeye.com/why-youre-getting-undercut-on-fees-and-what-to-do-about-it/"
     }
    ]
+  },
+  {
+   "id": "2026-12-16-rent-reviews-upwards-only-ban",
+   "date": "2026-12-16",
+   "t": "Rent reviews and the upwards-only ban",
+   "sub": "How a review sets the new rent, and the law that will let it fall",
+   "why": "Landlords often assume the rent can only go up at review, and tenants often sign without asking. Parliament has now passed a ban on upwards-only reviews, but it has not started yet. If you can explain both halves clearly, you will sound ahead of most agents on the call.",
+   "points": [
+    "An open market review, often every five years, resets the rent to what a willing landlord and a willing tenant would agree for the space on that date. It prices an imaginary lease, called the hypothetical lease, on largely the same terms as the real one.",
+    "The clause tells the surveyor what to ignore, known as the disregards. These usually include the tenant's own occupation, the goodwill of its business and improvements it paid for, so a tenant should not pay extra rent for its own work.",
+    "If the two sides cannot agree, the lease usually sends it to an arbitrator or an independent expert. A missed date does not normally end the right to review, because time is generally not of the essence unless the lease clearly says so.",
+    "Upwards-only means the rent stays put if the market has dropped. Made-up example: the rent is \u00a320,000 and the market rent at review is \u00a318,000. Upwards-only keeps it at \u00a320,000, while a two-way review brings it down to \u00a318,000.",
+    "The English Devolution and Community Empowerment Act 2026 bans upwards-only reviews in business leases in England and Wales, including contracted-out ones. It became law on 29 April 2026, but in early December no start date had been set. Commentators expect 2027 or 2028.",
+    "Leases granted before the ban starts keep their upwards-only reviews, but a renewal arrangement made on or after 17 March 2026 can be caught. Fixed stepped rents are still allowed, and tenants will be able to start a review themselves. The government has promised to consult on limits to how far rents can fall."
+   ],
+   "say": [
+    "\"The ban on upwards-only reviews has been passed, but it hasn't started yet. A lease you sign before it starts keeps the review clause it has, so let's get your solicitor to check the wording and the timing.\"",
+    "\"At review, the rent is based on what the space would let for on the open market that day. Work you've paid for yourself is usually left out, so keep a record of what you do and what it cost.\""
+   ],
+   "ask": [
+    "When is the next rent review, and does the clause say upwards only?",
+    "Is the review to market rent, linked to an index, or a fixed step?",
+    "What improvements have you made, who paid for them, and do you have the landlord's written consent?",
+    "Is there an option to renew or a renewal agreement, and what date was it signed?"
+   ],
+   "cards": [
+    [
+     "What does an open market rent review price?",
+     "A hypothetical lease of the space at the review date, between a willing landlord and a willing tenant."
+    ],
+    [
+     "Name three things a rent review usually disregards.",
+     "The tenant's occupation, the goodwill of its business, and improvements the tenant paid for."
+    ],
+    [
+     "The rent is \u00a320,000 and the market rent is \u00a318,000. What happens on an upwards-only review?",
+     "It stays at \u00a320,000. A two-way review would bring it down to \u00a318,000."
+    ],
+    [
+     "Is the ban on upwards-only rent reviews in force?",
+     "Not as of early December 2026. The Act became law on 29 April 2026, but no start date had been set."
+    ],
+    [
+     "Are fixed stepped rents banned?",
+     "No. Fixed stepped rents are still allowed."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Legislation.gov.uk: Landlord and Tenant Act 1954, Schedule 7A",
+     "u": "https://www.legislation.gov.uk/ukpga/Eliz2/2-3/56/schedule/7A"
+    },
+    {
+     "t": "LandlordZone: The upwards-only rent reviews ban (2 December 2026)",
+     "u": "https://www.landlordzone.co.uk/news/the-upwards-only-rent-reviews-ban-commences-in-england-and-wales"
+    },
+    {
+     "t": "Brodies: Open market rent reviews, how they work and what's changing",
+     "u": "https://brodies.com/insights/commercial-real-estate/open-market-rent-reviews-how-do-they-work-and-whats-changing/"
+    },
+    {
+     "t": "RICS Property Journal: Commercial property rent reviews",
+     "u": "https://ww3.rics.org/uk/en/journals/property-journal/apc--commercial-property-rent-reviews.html"
+    }
+   ]
   }
  ]
 }
