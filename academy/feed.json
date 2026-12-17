@@ -1048,6 +1048,71 @@
      "u": "https://ww3.rics.org/uk/en/journals/property-journal/apc--commercial-property-rent-reviews.html"
     }
    ]
+  },
+  {
+   "id": "2026-12-17-wault-explained",
+   "date": "2026-12-17",
+   "t": "WAULT: how long the income lasts",
+   "sub": "The average lease length left, weighted by rent",
+   "why": "When you sell a let parade, estate or office block, investors soon ask how long the income is secure. WAULT answers that in one number. If you can work it out, and say whether it runs to expiry or to break, you sound like someone worth dealing with.",
+   "points": [
+    "WAULT means weighted average unexpired lease term: the average time left on the leases in a building or portfolio, in years, with the bigger rents counting for more.",
+    "To work it out, multiply each tenant's yearly rent by the years left on its lease, add those up, then divide by the total yearly rent.",
+    "A made-up parade: \u00a312,000 a year with 5 years left, \u00a310,000 with 3 years and \u00a38,000 with 1 year. That is \u00a398,000 of rent to come, divided by \u00a330,000 a year, so the WAULT to expiry is about 3.3 years.",
+    "WAULT to break counts only up to the first date each tenant can leave. If the \u00a312,000 tenant can break in 2 years, the same parade drops to \u00a362,000 over \u00a330,000, or about 2.1 years.",
+    "Longer is not always better. A long WAULT suits a flat or falling market because the income is steady; a short one can suit a rising market because rents can be renegotiated sooner.",
+    "WAULT says nothing about whether the tenants can pay, and an average can hide one big lease ending soon. Always send the tenancy schedule too. If a unit does fall empty, rates relief normally lasts 3 months, or 6 for industrial premises."
+   ],
+   "say": [
+    "\"The WAULT is about 3.3 years to expiry, but 2.1 to break, so I'd rather give you both figures now than have your solicitor find the break later.\"",
+    "\"Before we go to market, it's worth asking your biggest tenant whether they'd give up their break or extend, because that one lease moves the average most.\""
+   ],
+   "ask": [
+    "\"Can you send me each lease's rent, expiry date and any break dates?\"",
+    "\"Have any of the tenants told you whether they plan to stay or go?\"",
+    "\"Are you after steady income, or would you welcome leases ending soon so you can reset the rents?\"",
+    "\"Are you quoting that WAULT to expiry or to break?\""
+   ],
+   "cards": [
+    [
+     "What does WAULT stand for?",
+     "Weighted average unexpired lease term."
+    ],
+    [
+     "How do you work out a WAULT?",
+     "Multiply each rent by the years left, add them up, then divide by the total yearly rent."
+    ],
+    [
+     "What is the difference between WAULT to expiry and to break?",
+     "To break counts only up to the first date each tenant can leave; to expiry counts the full lease."
+    ],
+    [
+     "When can a short WAULT be a good thing?",
+     "In a rising market, because rents can be renegotiated sooner."
+    ],
+    [
+     "What does WAULT not tell you?",
+     "Whether the tenants can pay, or that one big lease is ending soon."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "QuotedData: WAULT",
+     "u": "https://quoteddata.com/glossary/wault/"
+    },
+    {
+     "t": "Wikipedia: WAULT",
+     "u": "https://en.wikipedia.org/wiki/WAULT"
+    },
+    {
+     "t": "PropertyMetrics: Weighted average lease term, a practical guide",
+     "u": "https://propertymetrics.com/blog/weighted-average-lease-term-walt/"
+    },
+    {
+     "t": "GOV.UK: Empty property relief",
+     "u": "https://www.gov.uk/apply-for-business-rate-relief/empty-property-relief"
+    }
+   ]
   }
  ]
 }
