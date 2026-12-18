@@ -1113,6 +1113,67 @@
      "u": "https://www.gov.uk/apply-for-business-rate-relief/empty-property-relief"
     }
    ]
+  },
+  {
+   "id": "2026-12-18-cafe-or-takeaway-in-a-shop",
+   "date": "2026-12-18",
+   "t": "A caller wants a shop for food",
+   "sub": "Caf\u00e9 or takeaway? The answer changes everything",
+   "why": "Food enquiries on empty shops come in all the time, and the first question decides whether the deal is simple or months away. A caf\u00e9 usually fits a shop's planning use; a takeaway does not. Spotting the difference on the first call saves the landlord, the caller and you from a deal that stalls at the planning stage.",
+   "points": [
+    "The made-up enquiry: a caller wants a vacant 900 sq ft shop on a small Staffordshire high street, quoting \u00a312,000 a year, to sell food. Before anything else, find out how the food will be eaten.",
+    "In England, shops, and caf\u00e9s selling food and drink mostly eaten on the premises, both sit in Class E (E(a) and E(b)), set on 1 September 2020. So a shop to a caf\u00e9 does not normally need planning permission for the change of use itself.",
+    "A hot food takeaway, where the food is mostly eaten off the premises, is sui generis: in no class of its own. Changing a shop to a takeaway, or to a pub or wine bar, needs planning permission, and there is no permitted development right for it.",
+    "Even for a caf\u00e9, the works may need consent. The Planning Portal says a commercial extractor flue needs permission if cooking is planned, a new sign is likely to need advertisement consent, building regulations may apply, and tables and chairs on the pavement very likely need a highway licence.",
+    "The landlord's consent may also be needed, so check the lease's user clause before promising anything. A food business must also register with the council at least 28 days before it starts trading; it is free and cannot be refused.",
+    "If planning is needed, the next step is a deal subject to planning, so agree who applies, who pays and by when it must come through, and put it in the Heads of Terms."
+   ],
+   "say": [
+    "\"A sit-down caf\u00e9 should be fine on planning because it's in the same use class as the shop, but a takeaway isn't, so tell me which way most of your trade will go.\"",
+    "\"If you'll be cooking on site, the flue needs planning in its own right, so let's check with the landlord and the council before you spend money on a fit-out.\""
+   ],
+   "ask": [
+    "\"Will most of your customers eat in, or take food away?\"",
+    "\"Will you be cooking on the premises, and will you need an extractor?\"",
+    "\"Do you want to sell alcohol, or put tables outside?\"",
+    "\"When do you want to be trading, and is that date fixed?\""
+   ],
+   "cards": [
+    [
+     "Which use class covers a caf\u00e9 where food is mostly eaten on the premises?",
+     "Class E, sub-class E(b)."
+    ],
+    [
+     "Does a shop to caf\u00e9 change need planning permission?",
+     "Not normally for the change of use itself, though works may."
+    ],
+    [
+     "What class is a hot food takeaway?",
+     "Sui generis: no class of its own, so a shop to takeaway needs planning permission."
+    ],
+    [
+     "What does a caf\u00e9 that cooks on site usually need permission for?",
+     "A commercial extractor flue."
+    ],
+    [
+     "How long before trading must a food business register with the council?",
+     "At least 28 days."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Planning Portal: Use classes",
+     "u": "https://www.planningportal.co.uk/permission/common-projects/change-of-use/use-classes"
+    },
+    {
+     "t": "Planning Portal: Convert a shop to a caf\u00e9, pub or takeaway",
+     "u": "https://www.planningportal.co.uk/permission/common-projects/shops/i-want-to-convert-a-shop-to-a-cafe-public-house-or-takeaway"
+    },
+    {
+     "t": "GOV.UK: Starting a food business",
+     "u": "https://www.gov.uk/guidance/starting-a-food-business"
+    }
+   ]
   }
  ]
 }
