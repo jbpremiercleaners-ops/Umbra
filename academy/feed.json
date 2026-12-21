@@ -123,9 +123,9 @@
    "points": [
     "Net initial yield (NIY) is a property's net annual income as a percentage of the full cost of buying it: net income divided by (price plus buyer's costs), times 100.",
     "Buyer's costs usually include the purchase tax, agent and legal fees, and VAT on those fees; in England the purchase tax is Stamp Duty Land Tax (SDLT), while Wales and Scotland have their own taxes.",
-    "For a non-residential freehold in England, SDLT is 0% up to \u00a3150,000, 2% on the portion from \u00a3150,001 to \u00a3250,000, and 5% above \u00a3250,000; so \u00a3275,000 pays \u00a33,250 and \u00a3400,000 pays \u00a39,500.",
-    "A worked example: \u00a365,000 net income on a \u00a31,000,000 price is 6.5% on price alone, but with about \u00a360,000 of buyer's costs the NIY is \u00a365,000 divided by \u00a31,060,000, or 6.1%.",
-    "Turn it round to price a deal: capital value is income divided by the yield; an office let at \u00a370,000 a year at an 8% yield is worth about \u00a3875,000 before allowing for costs.",
+    "For a non-residential freehold in England, SDLT is 0% up to £150,000, 2% on the portion from £150,001 to £250,000, and 5% above £250,000; so £275,000 pays £3,250 and £400,000 pays £9,500.",
+    "A worked example: £65,000 net income on a £1,000,000 price is 6.5% on price alone, but with about £60,000 of buyer's costs the NIY is £65,000 divided by £1,060,000, or 6.1%.",
+    "Turn it round to price a deal: capital value is income divided by the yield; an office let at £70,000 a year at an 8% yield is worth about £875,000 before allowing for costs.",
     "Gross yield is rent over cost with nothing deducted; yields generally fall when the market is buoyant and rise when it is falling, so a lower yield means a higher price."
    ],
    "say": [
@@ -149,15 +149,15 @@
     ],
     [
      "What are the non-residential SDLT bands in England?",
-     "0% up to \u00a3150,000, 2% from \u00a3150,001 to \u00a3250,000, 5% above \u00a3250,000."
+     "0% up to £150,000, 2% from £150,001 to £250,000, 5% above £250,000."
     ],
     [
-     "\u00a365,000 income, \u00a31,000,000 price, \u00a360,000 costs: what NIY?",
+     "£65,000 income, £1,000,000 price, £60,000 costs: what NIY?",
      "6.1% (6.5% on price alone)."
     ],
     [
-     "An office let at \u00a370,000 a year at an 8% yield is worth about?",
-     "\u00a3875,000: income divided by the yield."
+     "An office let at £70,000 a year at an 8% yield is worth about?",
+     "£875,000: income divided by the yield."
     ]
    ],
    "sources": [
@@ -182,15 +182,15 @@
    "sub": "A made-up call about a workshop unit, where business rates relief decides the deal",
    "why": "Small occupiers often judge a unit on rent alone and get a shock when the rates bill arrives. If you can explain small business rate relief on the first call, you qualify them properly and stop deals falling over later. This made-up scenario shows what to ask and say at each step.",
    "points": [
-    "The call (made up): a sole trader runs a van repair business from a unit in Fenton and rings about a 1,200 sq ft workshop in Longton, asking rent \u00a37,800 a year, rateable value \u00a36,500. First find out why they are moving and when, before talking price.",
+    "The call (made up): a sole trader runs a van repair business from a unit in Fenton and rings about a 1,200 sq ft workshop in Longton, asking rent £7,800 a year, rateable value £6,500. First find out why they are moving and when, before talking price.",
     "Ask early whether they will keep their current unit. Small business rate relief is for a business that uses only one property, so a second unit changes the sums.",
-    "On GOV.UK, a business using one property with a rateable value of \u00a312,000 or less pays no business rates. From \u00a312,001 to \u00a315,000 the relief goes down gradually from 100% to 0%: \u00a313,500 gets 50% off and \u00a314,000 gets 33% off.",
-    "If they take a second property, relief on the main property continues for 36 months where the second property was taken on or after 27 November 2025 (12 months if before). After that it continues only if no other property has a rateable value above \u00a32,899 and the total of all of them is under \u00a320,000 (\u00a328,000 in London).",
-    "Relief is not automatic in practice: the occupier contacts the local council to check eligibility and get it, and must tell the council when circumstances change, such as taking another property. For 2026/27 the standard multiplier is 48p and the small business multiplier is 43.2p, for rateable values below \u00a351,000.",
+    "On GOV.UK, a business using one property with a rateable value of £12,000 or less pays no business rates. From £12,001 to £15,000 the relief goes down gradually from 100% to 0%: £13,500 gets 50% off and £14,000 gets 33% off.",
+    "If they take a second property, relief on the main property continues for 36 months where the second property was taken on or after 27 November 2025 (12 months if before). After that it continues only if no other property has a rateable value above £2,899 and the total of all of them is under £20,000 (£28,000 in London).",
+    "Relief is not automatic in practice: the occupier contacts the local council to check eligibility and get it, and must tell the council when circumstances change, such as taking another property. For 2026/27 the standard multiplier is 48p and the small business multiplier is 43.2p, for rateable values below £51,000.",
     "Close for the next step, not the deal: book a viewing, and agree the main terms you will put in heads of terms (rent, length of lease, any break, deposit or guarantee, repairs, use and whether the lease is inside or outside the 1954 Act renewal rights). Tell them the council, not you, confirms their rates."
    ],
    "say": [
-    "\"If this is the only unit your business uses, at a rateable value of \u00a36,500 you may well pay no rates at all, but the council confirms that, so it's worth a quick call to them.\"",
+    "\"If this is the only unit your business uses, at a rateable value of £6,500 you may well pay no rates at all, but the council confirms that, so it's worth a quick call to them.\"",
     "\"Are you keeping your current unit? If so, the relief rules change, so let's check the figures before you commit.\""
    ],
    "ask": [
@@ -202,14 +202,14 @@
    "cards": [
     [
      "Up to what rateable value is there no business rates to pay under small business rate relief?",
-     "\u00a312,000 or less, if it is the only property the business uses."
+     "£12,000 or less, if it is the only property the business uses."
     ],
     [
      "Over what range does the relief taper from 100% to 0%?",
-     "Rateable values from \u00a312,001 to \u00a315,000."
+     "Rateable values from £12,001 to £15,000."
     ],
     [
-     "How much relief does a rateable value of \u00a313,500 get?",
+     "How much relief does a rateable value of £13,500 get?",
      "50% off the bill."
     ],
     [
@@ -218,7 +218,7 @@
     ],
     [
      "What are the 2026/27 multipliers?",
-     "48p standard and 43.2p small business, for rateable values below \u00a351,000."
+     "48p standard and 43.2p small business, for rateable values below £51,000."
     ]
    ],
    "sources": [
@@ -232,23 +232,23 @@
    "id": "2026-11-30-budget-2026-business-rates",
    "date": "2026-11-30",
    "t": "Budget 2026: what changes for business rates",
-   "sub": "Bigger relief for small shops, caf\u00e9s and leisure from April 2027",
-   "why": "Rates are often the cost that decides whether a small occupier can afford a unit. The 28 October 2026 Budget changes who pays nothing on a small shop, caf\u00e9 or gym. Knowing the new thresholds lets you tell an applicant the true cost of occupying, and tell a landlord why a unit may now be easier to let.",
+   "sub": "Bigger relief for small shops, cafés and leisure from April 2027",
+   "why": "Rates are often the cost that decides whether a small occupier can afford a unit. The 28 October 2026 Budget changes who pays nothing on a small shop, café or gym. Knowing the new thresholds lets you tell an applicant the true cost of occupying, and tell a landlord why a unit may now be easier to let.",
    "points": [
     "The Autumn Budget was on 28 October 2026. The rates measures apply in England only, and the government says the details will be set out in regulations and guidance, so check they are in force before quoting them as final.",
-    "From 1 April 2027 until 31 March 2029, small business rate relief for qualifying retail, hospitality and leisure properties gives 100% relief up to \u00a318,000 rateable value, up from \u00a312,000. It then tapers evenly to nothing at \u00a321,000, up from \u00a315,000. Other properties stay on \u00a312,000 and \u00a315,000.",
+    "From 1 April 2027 until 31 March 2029, small business rate relief for qualifying retail, hospitality and leisure properties gives 100% relief up to £18,000 rateable value, up from £12,000. It then tapers evenly to nothing at £21,000, up from £15,000. Other properties stay on £12,000 and £15,000.",
     "Bills for retail, hospitality and leisure properties, pubs and live music venues are frozen in real terms for 2027/28 and 2028/29: increases are capped at inflation (CPI). The test is whether the property qualifies on 1 April of each year, and an empty property on that date does not qualify.",
     "The 2027/28 multipliers announced are 49.7p standard, 44.7p small business, 44.5p standard retail, hospitality and leisure, 39.5p small business retail, hospitality and leisure, and 52.5p for high-value properties. The retail, hospitality and leisure rates sit 5.2p below the others.",
-    "Pubs and live music venues get relief of 35% instead of 15% for 2027/28 and 2028/29, except live music venues with a rateable value of \u00a31m or more. The 1p transitional relief supplement is extended for two more years to help pay for the package.",
+    "Pubs and live music venues get relief of 35% instead of 15% for 2027/28 and 2028/29, except live music venues with a rateable value of £1m or more. The 1p transitional relief supplement is extended for two more years to help pay for the package.",
     "Vape shops lose small business rate relief, and vape shops and adult gaming centres lose the lower retail, hospitality and leisure multipliers and the freeze. The government also plans an anti-avoidance rule for business rates after a consultation this winter: that is a proposal, not yet law."
    ],
    "say": [
-    "\"From April 2027 a shop or caf\u00e9 with a rateable value up to \u00a318,000 should qualify for full small business rate relief, so on this unit you may pay no rates at all, subject to the regulations being made.\"",
+    "\"From April 2027 a shop or café with a rateable value up to £18,000 should qualify for full small business rate relief, so on this unit you may pay no rates at all, subject to the regulations being made.\"",
     "\"The Budget froze rates bills in real terms for retail, hospitality and leisure for two years, which gives your tenant more certainty on costs, and that helps us agree the rent.\""
    ],
    "ask": [
     "Is this your only business property, or do you occupy others?",
-    "What will you use it for: retail, a caf\u00e9, leisure, or something else?",
+    "What will you use it for: retail, a café, leisure, or something else?",
     "Do you know the rateable value, or shall I check it on the VOA list for you?",
     "When would you want to move in, before or after 1 April 2027?"
    ],
@@ -259,7 +259,7 @@
     ],
     [
      "From April 2027, what rateable value gets 100% small business relief for retail, hospitality and leisure?",
-     "Up to \u00a318,000, tapering to nothing at \u00a321,000."
+     "Up to £18,000, tapering to nothing at £21,000."
     ],
     [
      "How long do the new retail, hospitality and leisure thresholds last?",
@@ -426,7 +426,7 @@
     "Residential property, a building used or suitable for use as a dwelling, is taxable property for an investment-regulated pension scheme. Buying it is an unauthorised payment, so the member and the scheme administrator face tax. Hotels, care homes and buildings with living space need careful checking.",
     "A flat is not taxable property in two cases. One is a caretaker's flat lived in by an employee who must live there for the job and is not connected with the member or the employer. The other is a flat used with business premises the scheme owns, lived in by someone not connected with a member, such as the trader running the shop below.",
     "Any purchase from, sale to or letting to a member, the sponsoring employer or a connected person must be at market value on arm's-length terms. Otherwise HMRC treats it as an unauthorised payment. An independent valuation should normally support it, and where the member's business occupies, a commercial rent must be charged and paid under a proper lease.",
-    "A scheme can borrow up to 50% of the net value of its assets just before the borrowing, counting any existing loans and leaving out the property being bought. For example, \u00a3400,000 of assets with \u00a340,000 already borrowed gives a net value of \u00a3360,000 and room for \u00a3140,000 more. Borrowing over the limit brings a 40% scheme sanction charge on the excess.",
+    "A scheme can borrow up to 50% of the net value of its assets just before the borrowing, counting any existing loans and leaving out the property being bought. For example, £400,000 of assets with £40,000 already borrowed gives a net value of £360,000 and room for £140,000 more. Borrowing over the limit brings a 40% scheme sanction charge on the excess.",
     "A SSAS can also lend to its sponsoring employer, up to 50% of its net assets, secured by a first legal charge, normally for no more than five years and repaid in equal annual instalments. A SIPP cannot, because it has no sponsoring employer."
    ],
    "say": [
@@ -487,15 +487,15 @@
    "sub": "A made-up shop letting where the tenant wants six months free and a break",
    "why": "Rent-free requests come on almost every small shop letting, and the agent who can do the sums on the phone keeps control of the deal. Tying any incentive to the lease length and the break protects the landlord without losing the tenant. This made-up scenario also shows what the RICS leasing code expects when the tenant has no agent.",
    "points": [
-    "The call (made up): a hairdresser with no agent rings about a 700 sq ft shop in a Staffordshire market town, asking rent \u00a312,000 a year. She offers to take a 5-year lease with a tenant's break at year 3, if she gets 6 months rent-free for her fit-out.",
-    "Work out the net effective rent before you react. Over 5 years the headline rent is \u00a360,000; 6 months free takes off \u00a36,000, so \u00a354,000 over 5 years is \u00a310,800 a year. If she breaks at year 3 she has paid \u00a330,000 for 3 years, which is \u00a310,000 a year.",
+    "The call (made up): a hairdresser with no agent rings about a 700 sq ft shop in a Staffordshire market town, asking rent £12,000 a year. She offers to take a 5-year lease with a tenant's break at year 3, if she gets 6 months rent-free for her fit-out.",
+    "Work out the net effective rent before you react. Over 5 years the headline rent is £60,000; 6 months free takes off £6,000, so £54,000 over 5 years is £10,800 a year. If she breaks at year 3 she has paid £30,000 for 3 years, which is £10,000 a year.",
     "Trade, don't give. Options to put to the landlord: fewer months free; the full rent-free only if she gives up the break or pushes it later; part of the incentive held back until after the break date; or a rent deposit or guarantee in return. Get the landlord's instructions before offering any of these.",
     "She has no agent, so the RICS Code for Leasing Business Premises applies to how you deal with her. It has been a mandatory professional standard for RICS members in England and Wales since 1 September 2020. An unrepresented party must be told the code exists and must be recommended to get professional advice.",
     "Agreed terms on a letting must go in written heads of terms marked subject to contract, and the landlord or its agent must make sure they are in place before the first draft lease goes out. They must cover, among other things, any rent-free period or other incentive, any guarantor or rent deposit, and liability for service charge and insurance.",
     "Close for the next step: a viewing, then a written offer from her setting out rent, length, break, rent-free and what she will put in. Tell her you act for the landlord, so the landlord decides."
    ],
    "say": [
-    "\"Six months free on a five-year lease with a break at three works out at about \u00a310,000 a year if you leave at the break, so the landlord will want something back. Would you drop the break, or take the second half of the rent-free after it?\"",
+    "\"Six months free on a five-year lease with a break at three works out at about £10,000 a year if you leave at the break, so the landlord will want something back. Would you drop the break, or take the second half of the rent-free after it?\"",
     "\"I act for the landlord, so I'd recommend you get your own advice, and there's an RICS code on leasing business premises that you're entitled to know about. I'll send you the details.\""
    ],
    "ask": [
@@ -506,8 +506,8 @@
    ],
    "cards": [
     [
-     "What is the net effective rent of \u00a312,000 a year with 6 months free on a 5-year lease?",
-     "\u00a310,800 a year (\u00a354,000 over 5 years)."
+     "What is the net effective rent of £12,000 a year with 6 months free on a 5-year lease?",
+     "£10,800 a year (£54,000 over 5 years)."
     ],
     [
      "Since when has the RICS Code for Leasing Business Premises been mandatory for RICS members?",
@@ -548,7 +548,7 @@
     "In its interim response of 18 June 2026 the government said it intends that privately rented non-domestic buildings over 1,000 square metres (about 10,760 sq ft) must reach EPC B from 2031, where cost effective. That is a year later than the 2030 date first proposed, and it only takes effect once secondary legislation passes Parliament. It is a stated intention, not yet law.",
     "The planned interim step of EPC C by 2027 has been dropped. Buildings of 1,000 square metres or less stay at EPC E, with no set deadline for going further, which covers most small shops, offices and industrial units in Staffordshire.",
     "The existing escape routes stay. A landlord only has to do improvements that pay back within 7 years in energy savings, proved with three installer quotes. Most exemptions, including the 7-year payback, consent and more than 5% devaluation, last 5 years and only count once registered on the PRS Exemptions Register. They may not pass to a buyer.",
-    "Penalties for letting below E without an exemption are 10% of rateable value (minimum \u00a35,000, maximum \u00a350,000) for a breach under 3 months, and 20% of rateable value (minimum \u00a310,000, maximum \u00a3150,000) for 3 months or more, plus publication. Misleading information can cost up to \u00a35,000.",
+    "Penalties for letting below E without an exemption are 10% of rateable value (minimum £5,000, maximum £50,000) for a breach under 3 months, and 20% of rateable value (minimum £10,000, maximum £150,000) for 3 months or more, plus publication. Misleading information can cost up to £5,000.",
     "Enforcement is set to get tougher. Government factsheets on the Energy Independence Bill, published on 4 November 2026, describe clearer inspection powers for local authorities, a compliance database to spot non-compliant lets and duties to report on enforcement. This is a Bill, not yet law."
    ],
    "say": [
@@ -580,7 +580,7 @@
     ],
     [
      "Maximum penalty for letting below E for 3 months or more?",
-     "20% of rateable value, between \u00a310,000 and \u00a3150,000, plus publication."
+     "20% of rateable value, between £10,000 and £150,000, plus publication."
     ]
    ],
    "sources": [
@@ -740,7 +740,7 @@
     "NIA is the usable area, measured to the internal finish of the walls. It includes kitchens, corridors and entrance halls, but leaves out toilets, stairwells, lift wells, plant rooms and areas under 1.5 metres high. The Code uses NIA for shops and for general business space.",
     "Offices changed on 1 January 2016: RICS members measuring offices must use the International Property Measurement Standards (IPMS). IPMS 3 is the office measure closest to NIA, but it is the one with the most differences from the old NIA, so do not assume the two figures match.",
     "Shops are often compared in Zone A terms. The VOA splits the sales area into zones running back from the front, usually 6.1 metres (20 feet) deep. Zone A is the most valuable, Zone B is worth half of Zone A, Zone C half of Zone B, and the remainder half of Zone C. Storerooms and upstairs offices are priced per square metre but not zoned.",
-    "A worked example with made-up figures: a shop 6 metres wide and 20 metres deep is 120 square metres overall but about 65.3 square metres in terms of Zone A (36.6 + 18.3 + 9.15 + 1.3). A rent of \u00a313,000 a year is about \u00a3108 a square metre overall but about \u00a3199 a square metre Zone A, so always say which one you mean."
+    "A worked example with made-up figures: a shop 6 metres wide and 20 metres deep is 120 square metres overall but about 65.3 square metres in terms of Zone A (36.6 + 18.3 + 9.15 + 1.3). A rent of £13,000 a year is about £108 a square metre overall but about £199 a square metre Zone A, so always say which one you mean."
    ],
    "say": [
     "\"Before we compare that rent with the unit down the road, can I check how both were measured? Industrial is usually quoted on gross internal area, so a net figure will look dearer per square foot than it really is.\"",
@@ -800,9 +800,9 @@
    "sub": "A young company wants an office and the landlord wants security",
    "why": "Young companies take a lot of small offices, and the deal often stalls on security rather than rent. If you qualify the covenant early and know how a rent deposit works, you can put a fair offer to the landlord instead of losing the tenant to a unit with a softer landlord.",
    "points": [
-    "The made-up enquiry: a marketing company that has traded for two years rings about an 850 sq ft first-floor office in Newcastle-under-Lyme, asking \u00a38,500 a year on a new lease. The landlord says yes in principle, but wants a director's guarantee or a rent deposit.",
+    "The made-up enquiry: a marketing company that has traded for two years rings about an 850 sq ft first-floor office in Newcastle-under-Lyme, asking £8,500 a year on a new lease. The landlord says yes in principle, but wants a director's guarantee or a rent deposit.",
     "Under the RICS Code for leasing business premises, in force since 1 September 2020, the heads of terms must cover any requirement for a guarantor and/or rent deposit before a draft lease goes out. If the tenant has no property adviser, you must tell them the Code exists and recommend they take professional advice.",
-    "A commercial rent deposit is usually between six and twelve months' rent, depending on the rent, how long a re-let would take and the risk of default. Here, six months is \u00a34,250. Where the landlord has opted to tax, the deposit commonly includes a sum equal to the VAT on the rent, so six months plus VAT would be \u00a35,100. No VAT is payable on the deposit itself, because no supply is made when it is paid.",
+    "A commercial rent deposit is usually between six and twelve months' rent, depending on the rent, how long a re-let would take and the risk of default. Here, six months is £4,250. Where the landlord has opted to tax, the deposit commonly includes a sum equal to the VAT on the rent, so six months plus VAT would be £5,100. No VAT is payable on the deposit itself, because no supply is made when it is paid.",
     "The money is usually held in a separate account in the landlord's name, with the tenant still owning it and charging it to the landlord, or it is held on trust for the tenant. The landlord can draw on it for unpaid rent, insurance rent and service charge, or losses from a breach of the lease. It is seen as reasonable to give the tenant notice first so they can put it right.",
     "When the deposit comes back is a point to negotiate, not a fixed rule. Common triggers are a lawful assignment, the end of the term, a surrender, a break, or the tenant showing it can meet the lease obligations, for example through later accounts.",
     "The deed's main job is to protect the landlord if the tenant becomes insolvent. It is a collateral agreement under section 28(1) of the Landlord and Tenant (Covenants) Act 1995. If the deed is personal to the original landlord, a buyer of the building needs a new deed and charge, or it is only an unsecured creditor if the tenant fails, so check this when selling an investment."
@@ -930,12 +930,12 @@
     "Listen, then pause. Gong studied 67,149 recorded sales demos and found that successful reps pause for longer after an objection, while average reps speed up and talk for about 21 seconds without a break.",
     "Acknowledging is not agreeing. Show you heard the concern in a few words, and do not apologise for the fee or ask what it needs to be.",
     "Explore before you defend. Sales trainer Tony Morris suggests asking who they are comparing you to, then who they would choose if every fee were the same. If they would still pick someone else, the fee was not the real problem.",
-    "Respond in pounds, not percentages. Made-up example: on a \u00a3250,000 sale, 1.5% is \u00a33,750 and 1% is \u00a32,500, before VAT. The gap is \u00a31,250, but a price just 2% lower costs the seller \u00a35,000.",
+    "Respond in pounds, not percentages. Made-up example: on a £250,000 sale, 1.5% is £3,750 and 1% is £2,500, before VAT. The gap is £1,250, but a price just 2% lower costs the seller £5,000.",
     "Back it up with evidence, such as a similar unit you let or sold and how you did it. Never promise a price or a rent. If you do move on the fee, get something back, such as sole agency or a quick decision."
    ],
    "say": [
     "\"That's a fair thing to raise. Can I ask who you're comparing us with, and what they've said they'll do for that fee?\"",
-    "\"The difference between us is about \u00a31,250. I can't promise you a figure, but let me show you how we'd go about protecting the price, because a 2% drop would cost you \u00a35,000.\""
+    "\"The difference between us is about £1,250. I can't promise you a figure, but let me show you how we'd go about protecting the price, because a 2% drop would cost you £5,000.\""
    ],
    "ask": [
     "If all the fees were the same, who would you choose, and why?",
@@ -961,8 +961,8 @@
      "If every fee were the same, who would you choose?"
     ],
     [
-     "On a \u00a3250,000 sale, what is the gap between a 1.5% and a 1% fee, and what does a 2% lower price cost?",
-     "The fee gap is \u00a31,250 before VAT. The lower price costs \u00a35,000."
+     "On a £250,000 sale, what is the gap between a 1.5% and a 1% fee, and what does a 2% lower price cost?",
+     "The fee gap is £1,250 before VAT. The lower price costs £5,000."
     ]
    ],
    "sources": [
@@ -994,7 +994,7 @@
     "An open market review, often every five years, resets the rent to what a willing landlord and a willing tenant would agree for the space on that date. It prices an imaginary lease, called the hypothetical lease, on largely the same terms as the real one.",
     "The clause tells the surveyor what to ignore, known as the disregards. These usually include the tenant's own occupation, the goodwill of its business and improvements it paid for, so a tenant should not pay extra rent for its own work.",
     "If the two sides cannot agree, the lease usually sends it to an arbitrator or an independent expert. A missed date does not normally end the right to review, because time is generally not of the essence unless the lease clearly says so.",
-    "Upwards-only means the rent stays put if the market has dropped. Made-up example: the rent is \u00a320,000 and the market rent at review is \u00a318,000. Upwards-only keeps it at \u00a320,000, while a two-way review brings it down to \u00a318,000.",
+    "Upwards-only means the rent stays put if the market has dropped. Made-up example: the rent is £20,000 and the market rent at review is £18,000. Upwards-only keeps it at £20,000, while a two-way review brings it down to £18,000.",
     "The English Devolution and Community Empowerment Act 2026 bans upwards-only reviews in business leases in England and Wales, including contracted-out ones. It became law on 29 April 2026, but in early December no start date had been set. Commentators expect 2027 or 2028.",
     "Leases granted before the ban starts keep their upwards-only reviews, but a renewal arrangement made on or after 17 March 2026 can be caught. Fixed stepped rents are still allowed, and tenants will be able to start a review themselves. The government has promised to consult on limits to how far rents can fall."
    ],
@@ -1018,8 +1018,8 @@
      "The tenant's occupation, the goodwill of its business, and improvements the tenant paid for."
     ],
     [
-     "The rent is \u00a320,000 and the market rent is \u00a318,000. What happens on an upwards-only review?",
-     "It stays at \u00a320,000. A two-way review would bring it down to \u00a318,000."
+     "The rent is £20,000 and the market rent is £18,000. What happens on an upwards-only review?",
+     "It stays at £20,000. A two-way review would bring it down to £18,000."
     ],
     [
      "Is the ban on upwards-only rent reviews in force?",
@@ -1058,8 +1058,8 @@
    "points": [
     "WAULT means weighted average unexpired lease term: the average time left on the leases in a building or portfolio, in years, with the bigger rents counting for more.",
     "To work it out, multiply each tenant's yearly rent by the years left on its lease, add those up, then divide by the total yearly rent.",
-    "A made-up parade: \u00a312,000 a year with 5 years left, \u00a310,000 with 3 years and \u00a38,000 with 1 year. That is \u00a398,000 of rent to come, divided by \u00a330,000 a year, so the WAULT to expiry is about 3.3 years.",
-    "WAULT to break counts only up to the first date each tenant can leave. If the \u00a312,000 tenant can break in 2 years, the same parade drops to \u00a362,000 over \u00a330,000, or about 2.1 years.",
+    "A made-up parade: £12,000 a year with 5 years left, £10,000 with 3 years and £8,000 with 1 year. That is £98,000 of rent to come, divided by £30,000 a year, so the WAULT to expiry is about 3.3 years.",
+    "WAULT to break counts only up to the first date each tenant can leave. If the £12,000 tenant can break in 2 years, the same parade drops to £62,000 over £30,000, or about 2.1 years.",
     "Longer is not always better. A long WAULT suits a flat or falling market because the income is steady; a short one can suit a rising market because rents can be renegotiated sooner.",
     "WAULT says nothing about whether the tenants can pay, and an average can hide one big lease ending soon. Always send the tenancy schedule too. If a unit does fall empty, rates relief normally lasts 3 months, or 6 for industrial premises."
    ],
@@ -1118,18 +1118,18 @@
    "id": "2026-12-18-cafe-or-takeaway-in-a-shop",
    "date": "2026-12-18",
    "t": "A caller wants a shop for food",
-   "sub": "Caf\u00e9 or takeaway? The answer changes everything",
-   "why": "Food enquiries on empty shops come in all the time, and the first question decides whether the deal is simple or months away. A caf\u00e9 usually fits a shop's planning use; a takeaway does not. Spotting the difference on the first call saves the landlord, the caller and you from a deal that stalls at the planning stage.",
+   "sub": "Café or takeaway? The answer changes everything",
+   "why": "Food enquiries on empty shops come in all the time, and the first question decides whether the deal is simple or months away. A café usually fits a shop's planning use; a takeaway does not. Spotting the difference on the first call saves the landlord, the caller and you from a deal that stalls at the planning stage.",
    "points": [
-    "The made-up enquiry: a caller wants a vacant 900 sq ft shop on a small Staffordshire high street, quoting \u00a312,000 a year, to sell food. Before anything else, find out how the food will be eaten.",
-    "In England, shops, and caf\u00e9s selling food and drink mostly eaten on the premises, both sit in Class E (E(a) and E(b)), set on 1 September 2020. So a shop to a caf\u00e9 does not normally need planning permission for the change of use itself.",
+    "The made-up enquiry: a caller wants a vacant 900 sq ft shop on a small Staffordshire high street, quoting £12,000 a year, to sell food. Before anything else, find out how the food will be eaten.",
+    "In England, shops, and cafés selling food and drink mostly eaten on the premises, both sit in Class E (E(a) and E(b)), set on 1 September 2020. So a shop to a café does not normally need planning permission for the change of use itself.",
     "A hot food takeaway, where the food is mostly eaten off the premises, is sui generis: in no class of its own. Changing a shop to a takeaway, or to a pub or wine bar, needs planning permission, and there is no permitted development right for it.",
-    "Even for a caf\u00e9, the works may need consent. The Planning Portal says a commercial extractor flue needs permission if cooking is planned, a new sign is likely to need advertisement consent, building regulations may apply, and tables and chairs on the pavement very likely need a highway licence.",
+    "Even for a café, the works may need consent. The Planning Portal says a commercial extractor flue needs permission if cooking is planned, a new sign is likely to need advertisement consent, building regulations may apply, and tables and chairs on the pavement very likely need a highway licence.",
     "The landlord's consent may also be needed, so check the lease's user clause before promising anything. A food business must also register with the council at least 28 days before it starts trading; it is free and cannot be refused.",
     "If planning is needed, the next step is a deal subject to planning, so agree who applies, who pays and by when it must come through, and put it in the Heads of Terms."
    ],
    "say": [
-    "\"A sit-down caf\u00e9 should be fine on planning because it's in the same use class as the shop, but a takeaway isn't, so tell me which way most of your trade will go.\"",
+    "\"A sit-down café should be fine on planning because it's in the same use class as the shop, but a takeaway isn't, so tell me which way most of your trade will go.\"",
     "\"If you'll be cooking on site, the flue needs planning in its own right, so let's check with the landlord and the council before you spend money on a fit-out.\""
    ],
    "ask": [
@@ -1140,11 +1140,11 @@
    ],
    "cards": [
     [
-     "Which use class covers a caf\u00e9 where food is mostly eaten on the premises?",
+     "Which use class covers a café where food is mostly eaten on the premises?",
      "Class E, sub-class E(b)."
     ],
     [
-     "Does a shop to caf\u00e9 change need planning permission?",
+     "Does a shop to café change need planning permission?",
      "Not normally for the change of use itself, though works may."
     ],
     [
@@ -1152,7 +1152,7 @@
      "Sui generis: no class of its own, so a shop to takeaway needs planning permission."
     ],
     [
-     "What does a caf\u00e9 that cooks on site usually need permission for?",
+     "What does a café that cooks on site usually need permission for?",
      "A commercial extractor flue."
     ],
     [
@@ -1166,12 +1166,73 @@
      "u": "https://www.planningportal.co.uk/permission/common-projects/change-of-use/use-classes"
     },
     {
-     "t": "Planning Portal: Convert a shop to a caf\u00e9, pub or takeaway",
+     "t": "Planning Portal: Convert a shop to a café, pub or takeaway",
      "u": "https://www.planningportal.co.uk/permission/common-projects/shops/i-want-to-convert-a-shop-to-a-cafe-public-house-or-takeaway"
     },
     {
      "t": "GOV.UK: Starting a food business",
      "u": "https://www.gov.uk/guidance/starting-a-food-business"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-21-bank-rate-held-at-4-percent",
+   "date": "2026-12-21",
+   "t": "Bank Rate held at 4%: what it means for deals",
+   "sub": "The December 2026 decision, the split vote and February",
+   "why": "Investors, pension fund buyers and owner-occupiers borrowing to buy all ask where interest rates are going, because it sets what they can pay. Knowing the latest decision and what the Bank actually said lets you talk about it accurately without guessing.",
+   "points": [
+    "On 17 December 2026 the Bank of England held Bank Rate at 4%. It had raised it from 3.75% to 4% on 5 November 2026.",
+    "The vote was 5 to 4. Five members voted to hold; four (Megan Greene, Clare Lombardelli, Catherine Mann and Huw Pill) voted to raise it to 4.25%.",
+    "CPI inflation was 3.6% in November 2026, against the 2% target. The Bank now expects it to peak at around 4% in mid-2027, down from about 5% in its November forecast, mainly because energy prices have fallen.",
+    "The Bank said a further increase as soon as February is possible. The next decision is due on 4 February 2027.",
+    "Banks usually pass Bank Rate changes on to their customers, so loans and mortgages tend to cost more when it rises. Many commercial loans are priced as a margin over a base rate, so buyers borrowing to purchase feel it directly.",
+    "For an investment, the yield a buyer will accept has to make sense against what their borrowing costs. When rates are higher or expected to rise, borrowers can usually pay less, while cash buyers such as pension schemes are less affected by the cost of debt."
+   ],
+   "say": [
+    "\"The Bank held rates at 4% in December, but it was a 5 to 4 vote and it said another rise in February is possible, so if you are borrowing it is worth getting terms agreed with your lender early.\"",
+    "\"Rates matter most to buyers using debt. If your pension scheme is buying with cash, the Bank's decision changes your alternatives more than your costs.\""
+   ],
+   "ask": [
+    "Are you buying with cash, or will you be borrowing, and from whom?",
+    "Have you got an agreement in principle from your lender, and is the rate fixed or linked to a base rate?",
+    "What return do you need on this purchase to make it work at today's borrowing costs?",
+    "How long would a rate rise in February change your plans or your timescale?"
+   ],
+   "cards": [
+    [
+     "What was Bank Rate after the 17 December 2026 decision?",
+     "4%, held."
+    ],
+    [
+     "When was Bank Rate last raised, and to what?",
+     "5 November 2026, from 3.75% to 4%."
+    ],
+    [
+     "How did the MPC vote in December 2026?",
+     "5 to 4: five to hold, four to raise to 4.25%."
+    ],
+    [
+     "What was CPI inflation in November 2026?",
+     "3.6%, against a 2% target."
+    ],
+    [
+     "When is the next Bank Rate decision?",
+     "4 February 2027, and the Bank said a rise then is possible."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Bank of England: Bank Rate maintained at 4%, December 2026 Monetary Policy Summary and Minutes",
+     "u": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "t": "Bank of England: Interest rates and Bank Rate, our latest decision",
+     "u": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    },
+    {
+     "t": "MTA: Monetary Policy Committee interest rate decision, December 2026",
+     "u": "https://www.mta.org.uk/resources/monetary-policy-committee-interest-rate-decision-december-2026/"
     }
    ]
   }
