@@ -1235,6 +1235,63 @@
      "u": "https://www.mta.org.uk/resources/monetary-policy-committee-interest-rate-decision-december-2026/"
     }
    ]
+  },
+  {
+   "id": "2026-12-22-talk-less-listen-more",
+   "date": "2026-12-22",
+   "t": "Talk less, listen more on the phone",
+   "sub": "What recorded sales calls show about talk time and questions",
+   "why": "On an enquiry or pitch call it is easy to fill every gap with facts about the unit. Gong, a company that records and analyses business sales calls, has found that the sellers who win talk less, ask fewer but better questions and spend more time on the next step. The research is mostly from outside property, so treat the figures as a guide, not a rule.",
+   "points": [
+    "Gong analysed 326,000 sales calls of at least 10 minutes. On average the seller talked for 60% of the call. In deals that were won the seller talked for 57%, and in deals that were lost, 62%.",
+    "An earlier Gong study in 2016 gave a \"golden ratio\" of 43% talking and 57% listening. Talking for more than 65% of a call was linked to lower win rates. Aim to listen for more than half the call.",
+    "More questions is not better. Won deals averaged 15 to 16 questions a call and lost deals about 20. Gong suggests digging into 3 or 4 problems with 11 to 14 questions in total, spread through the call rather than fired off at the start.",
+    "Lost deals often have long seller monologues. Paraphrase what they said and check it, swap yes or no questions for open ones, say \"tell me more\" when they mention a problem, and pause about two seconds before you reply.",
+    "Cold calls are different: you have to earn the conversation. Gong found that reps who talked for 25 seconds or less were half as likely to book a meeting, and suggests you may need to talk for up to 37 seconds to explain why you are calling.",
+    "Top performers spent 12.7% more time talking about next steps. Their talk time also stayed steady whether they won or lost, while low performers swung from 54% in won deals to 64% in lost ones, talking more when the call was going badly."
+   ],
+   "say": [
+    "\"Before I tell you any more about the unit, tell me a bit about how you're set up now and what's not working.\"",
+    "\"So the yard matters more than the office space. Tell me more about that.\""
+   ],
+   "ask": [
+    "What's prompted the move now?",
+    "What's the one thing the new place has to have?",
+    "How would you like to take it from here: a viewing this week, or the details first?",
+    "Who else needs to see it before you decide?"
+   ],
+   "cards": [
+    [
+     "In Gong's study of 326,000 calls, how much did sellers talk in won and lost deals?",
+     "57% in won deals, 62% in lost deals."
+    ],
+    [
+     "What was Gong's 2016 golden ratio?",
+     "43% talking, 57% listening."
+    ],
+    [
+     "How many questions a call did won deals average, against lost deals?",
+     "15 to 16 in won deals, about 20 in lost deals."
+    ],
+    [
+     "How long a pause does Gong suggest before replying?",
+     "About two seconds."
+    ],
+    [
+     "How much more time did top performers spend on next steps?",
+     "12.7% more."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Gong: Mastering the talk-to-listen ratio in sales calls",
+     "u": "https://www.gong.io/blog/talk-to-listen-conversion-ratio"
+    },
+    {
+     "t": "Gong: Sales call tips",
+     "u": "https://www.gong.io/blog/sales-call-tips"
+    }
+   ]
   }
  ]
 }
