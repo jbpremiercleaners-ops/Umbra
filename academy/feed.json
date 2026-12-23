@@ -1292,6 +1292,63 @@
      "u": "https://www.gong.io/blog/sales-call-tips"
     }
    ]
+  },
+  {
+   "id": "2026-12-23-service-charges-rics-standard",
+   "date": "2026-12-23",
+   "t": "Service charges: what tenants can be charged",
+   "sub": "The RICS standard, 2nd edition, in force from 31 December 2025",
+   "why": "On multi-let estates, parades and office buildings the service charge can matter as much as the rent to a tenant. Applicants ask what it covers and whether it will creep up, and a clear answer builds trust. Knowing the RICS rules also helps you spot a cost a landlord should not be passing on.",
+   "points": [
+    "RICS's professional statement Service charges in commercial property, 2nd edition, has been in force since 31 December 2025. It sets mandatory requirements for RICS members and RICS-regulated firms who manage service charges in the UK.",
+    "The lease comes first: costs can only be recovered if the lease allows them, and the manager must recover no more than 100% of the proper and actual cost of the services.",
+    "Budgets, with a commentary explaining them, must be issued at least one month before the service charge year starts. Approved year-end accounts must be issued within four months of the year end. Both must come with an apportionment matrix showing each tenant's share.",
+    "Service charge money, including reserve and sinking funds, must be held in separate (or virtual) bank accounts, with interest credited back at normal commercial rates. Management fees should be a fixed fee set for the year; a percentage of the service charge is no longer considered appropriate.",
+    "Costs that should not be recovered include the original design and construction, improvements beyond normal repair and replacement, future redevelopment, the landlord's own investment costs such as letting and rent collection, the share for empty units or the landlord's own use, and costs caused by negligence.",
+    "The share must be fair, transparent and go to those who benefit; rateable value is no longer recommended as the basis. A tenant generally cannot hold back a properly demanded charge, though holding back a clear arithmetic error may not be unreasonable."
+   ],
+   "say": [
+    "\"The service charge covers the shared parts of the estate, and the managing agent has to send a budget a month before each year starts and the accounts within four months of the year end, so you can see exactly where the money goes.\"",
+    "\"If a unit next door is empty, its share of the costs sits with the landlord, not with you.\""
+   ],
+   "ask": [
+    "What did this year's service charge budget come to, and what did last year's accounts show?",
+    "Is there a sinking fund, and what is it building up for?",
+    "How is the management fee set: a fixed fee or a percentage?",
+    "How is each unit's share worked out?"
+   ],
+   "cards": [
+    [
+     "When did the RICS service charge standard, 2nd edition, come into force?",
+     "31 December 2025."
+    ],
+    [
+     "How far ahead must a service charge budget be issued?",
+     "At least one month before the service charge year starts."
+    ],
+    [
+     "How soon must approved year-end accounts be issued?",
+     "Within four months of the year end."
+    ],
+    [
+     "How should the management fee be set?",
+     "As a fixed fee for the year, not a percentage of the service charge."
+    ],
+    [
+     "Who pays the service charge share of an empty unit?",
+     "The landlord."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "RICS: Service charges in commercial property",
+     "u": "https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/real-estate-standards/service-charges-in-commercial-property"
+    },
+    {
+     "t": "RICS: Service charges in commercial property, 2nd edition (amended October 2025)",
+     "u": "https://www.rics.org/content/dam/ricsglobal/documents/standards/Service-charges-in-CP_2nd-ed_amended-Oct-2025-effective-date-amended.pdf"
+    }
+   ]
   }
  ]
 }
