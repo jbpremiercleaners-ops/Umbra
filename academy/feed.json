@@ -1349,6 +1349,67 @@
      "u": "https://www.rics.org/content/dam/ricsglobal/documents/standards/Service-charges-in-CP_2nd-ed_amended-Oct-2025-effective-date-amended.pdf"
     }
    ]
+  },
+  {
+   "id": "2026-12-24-term-and-reversion",
+   "date": "2026-12-24",
+   "t": "Term and reversion: valuing rent that will change",
+   "sub": "Under-rented and over-rented investments, and how valuers price them",
+   "why": "Many investments you sell are let at a rent above or below today's market rent. Buyers price the income now and the rent it will move to at the next review, break or lease end differently. If you can explain that on the phone, you can defend an asking price and spot where the value really sits.",
+   "points": [
+    "Passing rent is the rent paid under the current lease. Market rent, or estimated rental value (ERV), is what the property would let for today, backed by comparable lettings. The reversion is the point where the income changes to market rent, such as a rent review or lease expiry.",
+    "A property let below market rent is reversionary (under-rented). RICS describes valuing it by term and reversion: the term income up to the reversion is below market and so less risky, so it takes a slightly lower yield; the reversion to market rent takes a market yield, discounted back from the reversion date. The two are added together.",
+    "A property let above market rent is over-rented, and the extra rent only lasts until the next reversion, such as a break option, lease expiry, or an up-down or down-only review. RICS describes the hardcore and top slice method: the hardcore is the market rent, valued at a market yield; the top slice is the rent above market until the reversion, which is riskier, so its yield is moved up.",
+    "An illustration with assumed yields: a unit let at \u00a320,000 a year, ERV \u00a325,000, reverting in 3 years. Term at 7%: 20,000 x 2.6243 = about \u00a352,500. Reversion at 8%: 25,000 / 0.08 = \u00a3312,500, discounted 3 years = about \u00a3248,100. Total about \u00a3300,600, before purchaser's costs. Most of the value sits in the reversion.",
+    "The same unit over-rented at \u00a330,000 with ERV 25,000: hardcore 25,000 / 0.08 = \u00a3312,500, plus a top slice of \u00a35,000 for 3 years at 10% (5,000 x 2.4869 = about \u00a312,400). Total about \u00a3324,900. The extra \u00a35,000 a year adds far less than a permanent \u00a35,000 would.",
+    "Instead of a different yield for each slice, a valuer can apply one equivalent yield to both, a weighted average worked out by interpolation or software. The reversionary yield is ERV divided by value. Yields and rents must be on the same basis: do not mix gross rent with a yield taken from net income."
+   ],
+   "say": [
+    "\"The tenant pays below market today, and the review in three years is where the buyer gets the uplift, so most of the value is in that reversion.\"",
+    "\"The rent is above what the unit would let for now, so a buyer will only pay full value for the market rent and treat the extra as short-term income until the break.\""
+   ],
+   "ask": [
+    "When is the next rent review, break or lease expiry, and what kind of review is it?",
+    "What would the unit let for today, and what lettings back that up?",
+    "Is the rent you quoted the rent actually being paid, after any incentives?",
+    "Is the tenant likely to stay at the reversion, or should we allow for a void and reletting costs?"
+   ],
+   "cards": [
+    [
+     "What is the reversion?",
+     "The point where income changes to market rent, such as a rent review or lease expiry."
+    ],
+    [
+     "Why does term income below market take a slightly lower yield?",
+     "Because it is below market rent and so less risky."
+    ],
+    [
+     "In hardcore and top slice, what is the top slice?",
+     "The rent above market rent, received until the reversion."
+    ],
+    [
+     "Why is the top slice given a higher yield?",
+     "Because it is riskier: it only lasts until the reversion."
+    ],
+    [
+     "How is the reversionary yield worked out?",
+     "ERV divided by the property's value."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "RICS Property Journal: APC valuation competency advice",
+     "u": "https://ww3.rics.org/uk/en/journals/property-journal/apc-valuation-competency-advice.html"
+    },
+    {
+     "t": "Umbrex: Term and Reversion Method",
+     "u": "https://umbrex.com/resources/frameworks/real-estate-construction-frameworks/term-and-reversion-method/"
+    },
+    {
+     "t": "LoopNet UK: Reversionary yield in commercial property investment",
+     "u": "https://www.loopnet.co.uk/commercial-property-guides/investing/reversionary-yield-in-commercial-property-investment"
+    }
+   ]
   }
  ]
 }
