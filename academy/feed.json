@@ -1410,6 +1410,71 @@
      "u": "https://www.loopnet.co.uk/commercial-property-guides/investing/reversionary-yield-in-commercial-property-investment"
     }
    ]
+  },
+  {
+   "id": "2026-12-25-empty-industrial-unit-landlord-call",
+   "date": "2026-12-25",
+   "t": "A landlord's industrial unit falls empty",
+   "sub": "A made-up call where the clock on empty rates helps win the instruction",
+   "why": "When a tenant moves out, the landlord loses rent and soon starts paying the rates too. An agent who knows the rates, EPC and VAT questions sounds like the safe pair of hands. That is often what wins the instruction over a cheaper fee.",
+   "points": [
+    "The scene: a landlord rings about a 2,500 sq ft unit on a small industrial estate near Kidsgrove. The tenant left at the end of November and he wants it let. Start by finding out when it became empty, because the dates drive everything else.",
+    "Empty rates: an empty property pays no business rates for 3 months from when it becomes empty, and industrial premises such as warehouses get a further 3 months, so 6 in total. After that, most owners pay full rates. A unit empty since late November is rate-free only until about late May.",
+    "Some empty property stays free until it is reoccupied: listed buildings and anything with a rateable value under \u00a32,900. A small industrial unit will usually be above that, so the 6-month clock is real money to the landlord.",
+    "EPC: a landlord must have an EPC to let business premises, and all EPCs are valid for 10 years. Not making one available to a prospective tenant can bring a fine of \u00a3500 to \u00a35,000, based on the rateable value. Under the minimum energy standard, he can only grant a new lease if the unit is rated at least E, unless a valid exemption is registered.",
+    "Leases outside the energy standard: a lease for a fixed term of 6 months or less (unless it can run on past 6 months, or the tenant has been in over 12 months) and leases of 99 years or more. Everything in between is covered, so a normal 3 to 10 year industrial lease needs the E.",
+    "VAT: renting commercial property is normally exempt from VAT, unless the landlord has opted to tax, in which case VAT is charged on the rent and he can normally recover VAT on his costs. Ask, because an option to tax matters to tenants who cannot recover VAT, and it must be shown on the particulars."
+   ],
+   "say": [
+    "\"Being industrial, you've got six months off the rates from when it went empty, so we've until roughly late May before you start paying full rates. Let's aim to have someone agreed well before then.\"",
+    "\"Before we go live I need two things from you: the EPC, so I can check its date and that it's an E or better, and whether you've opted to tax the building, so we quote the rent correctly.\""
+   ],
+   "ask": [
+    "What date exactly did the tenant move out and hand back the keys?",
+    "Have you got an EPC for the unit, and do you know its rating and when it was done?",
+    "Have you opted to tax the building for VAT?",
+    "Is there anything the tenant left to put right, and would you consider a short let while it is sorted?"
+   ],
+   "cards": [
+    [
+     "How long is an empty industrial unit free of business rates?",
+     "6 months: the usual 3 months plus a further 3 for industrial premises. Then most owners pay full rates."
+    ],
+    [
+     "Which empty properties stay rate-free until reoccupied?",
+     "Listed buildings and those with a rateable value under \u00a32,900."
+    ],
+    [
+     "How long is a commercial EPC valid?",
+     "10 years."
+    ],
+    [
+     "What is the minimum EPC rating to grant a new commercial lease?",
+     "E, unless a valid exemption is registered."
+    ],
+    [
+     "What happens to the rent if a landlord opts to tax?",
+     "VAT is charged on it, and the landlord can normally recover VAT on his costs."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Business rates relief: empty property relief (GOV.UK)",
+     "u": "https://www.gov.uk/business-rates-relief/empty-property-relief"
+    },
+    {
+     "t": "Energy Performance Certificates for your business premises (GOV.UK)",
+     "u": "https://www.gov.uk/energy-performance-certificate-commercial-property"
+    },
+    {
+     "t": "Non-domestic private rented property: minimum energy efficiency standard, landlord guidance (GOV.UK)",
+     "u": "https://www.gov.uk/guidance/non-domestic-private-rented-property-minimum-energy-efficiency-standard-landlord-guidance"
+    },
+    {
+     "t": "Opting to tax land and buildings (VAT Notice 742A)",
+     "u": "https://www.gov.uk/guidance/opting-to-tax-land-and-buildings-notice-742a"
+    }
+   ]
   }
  ]
 }
