@@ -1597,6 +1597,67 @@
      "u": "https://www.supersummary.com/spin-selling/summary/"
     }
    ]
+  },
+  {
+   "id": "2026-12-30-forfeiture-ending-a-lease-for-breach",
+   "date": "2026-12-30",
+   "t": "Forfeiture: ending a lease for breach",
+   "sub": "How a landlord takes a unit back, and how it goes wrong",
+   "why": "When a tenant stops paying, landlords often ring their agent first and ask if they can change the locks. Knowing the basics of forfeiture lets you explain the risks and get a solicitor involved before the landlord loses the right by accident.",
+   "points": [
+    "Forfeiture is the landlord ending the lease early because the tenant broke it. The landlord can only do it if the lease has a forfeiture (re-entry) clause that covers the breach, and any conditions in that clause are met.",
+    "For unpaid rent, no section 146 notice is needed. For other breaches, such as disrepair or using the unit for the wrong purpose, the landlord must first serve a notice under section 146 of the Law of Property Act 1925.",
+    "A section 146 notice must say what the breach is, ask the tenant to put it right if it can be put right, and ask for compensation. The landlord can only forfeit if the tenant then fails to do this within a reasonable time.",
+    "There are two ways to forfeit: peaceable re-entry, usually changing the locks out of hours, or issuing and serving a claim for possession. Using violence against someone who resists is a criminal offence, and re-entry is unlawful if anyone lives in the premises, so lock changes are mostly for commercial units.",
+    "The right is easily waived. If the landlord knows of the breach and does anything that treats the lease as still going, such as demanding or accepting rent, using CRAR, granting a consent or serving other notices, the right to forfeit for that breach is lost. For a once and for all breach like unpaid rent or an unauthorised subletting, it is lost until there is a fresh breach.",
+    "The tenant can ask the court for relief, which puts the lease back. For rent arrears, relief is normally granted if the tenant pays the arrears, interest and reasonable costs, and the application should be made within six months of forfeiture. For other breaches the tenant must put the breach right, or be ready to, and promise to keep to the lease."
+   ],
+   "say": [
+    "\"Before anyone changes the locks, please speak to your solicitor. If we chase or take this quarter's rent first, you could lose the right to forfeit for these arrears.\"",
+    "\"Even if you take the unit back, the tenant can ask the court for the lease back if they pay what they owe and your costs. So it's worth thinking about whether you want the unit back or the money.\""
+   ],
+   "ask": [
+    "\"Does the lease have a forfeiture clause, and has your solicitor checked it covers this?\"",
+    "\"Since the rent was missed, has anyone asked for rent, accepted a payment or written to the tenant about anything else?\"",
+    "\"Is anyone living at the property, or is there a subtenant in there?\"",
+    "\"Would you rather have the unit back to relet, or recover the arrears from the tenant or a guarantor?\""
+   ],
+   "cards": [
+    [
+     "Does a landlord need a section 146 notice to forfeit for unpaid rent?",
+     "No. It is needed for other breaches, not for non-payment of rent."
+    ],
+    [
+     "What must a section 146 notice do?",
+     "Say what the breach is, ask for it to be put right if it can be, and ask for compensation."
+    ],
+    [
+     "Name two ways a landlord can forfeit.",
+     "Peaceable re-entry, usually changing the locks, or issuing and serving a possession claim."
+    ],
+    [
+     "Give two acts that can waive the right to forfeit.",
+     "Demanding or accepting rent, using CRAR, granting a consent or serving other notices, once the landlord knows of the breach."
+    ],
+    [
+     "How does a tenant normally get relief for rent arrears?",
+     "By paying the arrears, interest and reasonable costs, applying within six months of forfeiture."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Law of Property Act 1925, section 146",
+     "u": "https://www.legislation.gov.uk/ukpga/1925/20/section/146"
+    },
+    {
+     "t": "Forfeiture: a guide for commercial landlords (Charles Russell Speechlys)",
+     "u": "https://www.charlesrussellspeechlys.com/en/insights/campaigns/surveyors-refresher/termination-of-tenancies/forfeiture---a-guide-for-commercial-landlords/"
+    },
+    {
+     "t": "Relief from forfeiture (Harper James)",
+     "u": "https://harperjames.co.uk/article/relief-from-forfeiture/"
+    }
+   ]
   }
  ]
 }
