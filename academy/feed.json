@@ -1658,6 +1658,71 @@
      "u": "https://harperjames.co.uk/article/relief-from-forfeiture/"
     }
    ]
+  },
+  {
+   "id": "2026-12-31-covenant-strength-and-value",
+   "date": "2026-12-31",
+   "t": "Covenant strength: who pays the rent",
+   "sub": "Why the tenant behind the lease moves the price",
+   "why": "An investor buying a let unit is really buying the tenant's promise to pay. If you can say clearly how strong that tenant is, and what backs them up, you price the deal better and answer the buyer's first question before they ask it.",
+   "points": [
+    "Covenant strength is the tenant's ability to keep all the promises in the lease. That means rent, but also insurance, service charge, repairs and decoration, and any other payments the lease requires.",
+    "A stronger covenant lowers the risk and so the yield, which raises the value. A weaker tenant pushes the yield up. As an illustration, \u00a320,000 a year capitalised at 7% is about \u00a3285,700, but at 9% it is about \u00a3222,200, before buyer's costs.",
+    "Start with the tenant's accounts on Companies House. A private company has 9 months from its year end to file, so the latest figures can be well over a year old. Small companies and micro-entities do not have to file a profit and loss account, so often you will only see a balance sheet.",
+    "Credit reports from agencies such as Creditsafe, Dun and Bradstreet and Experian are widely used, but they lean on the last filed accounts. One published guide treats a credit score of 80 or more as strong and below 50 as weak, trading for 5 years or more as strong, and rent below 10% of turnover as strong and above 25% as weak. Thresholds vary by landlord and market.",
+    "For an existing tenant, their payment history is probably the best guide. References from previous landlords tend to be more useful than bank references. A request to move from quarterly to monthly rent can be an early sign of cash-flow trouble.",
+    "A weak covenant can be backed with a personal or parent company guarantee, or a rent deposit. A deposit caps what the landlord can recover at the deposit amount. Release is often tied to the accounts, for example three years of net profits above three times the rent."
+   ],
+   "say": [
+    "\"The rent is only as good as the tenant paying it, so before we talk price let me send you their last three years of accounts and the payment history.\"",
+    "\"It is a newer business, so we would want either a personal guarantee or a six month rent deposit, released once they show three years of profits at three times the rent.\""
+   ],
+   "ask": [
+    "How long has the tenant traded, and have they ever paid late?",
+    "Can we see the last filed accounts, and any management accounts since?",
+    "Roughly what share of their turnover does the rent take?",
+    "Is there a guarantor or a rent deposit, and on what terms is it released?"
+   ],
+   "cards": [
+    [
+     "What does covenant strength cover?",
+     "The tenant's ability to keep all lease promises: rent, insurance, service charge, repairs and other payments."
+    ],
+    [
+     "How does a stronger covenant affect yield and value?",
+     "Lower risk means a lower yield and so a higher value."
+    ],
+    [
+     "How long does a private company have to file accounts?",
+     "9 months from its year end."
+    ],
+    [
+     "What rent to turnover ratio did one guide call strong and weak?",
+     "Below 10% strong, above 25% weak."
+    ],
+    [
+     "What does a rent deposit do to the landlord's recovery?",
+     "It caps what can be recovered at the deposit amount."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "What is covenant strength of a tenant? (SHMA)",
+     "u": "https://www.shma.co.uk/our-thoughts/what-is-covenant-strength-of-a-tenant/"
+    },
+    {
+     "t": "Assessing covenant strength (LandlordZone)",
+     "u": "https://www.landlordzone.co.uk/news/assessing-covenant-strength"
+    },
+    {
+     "t": "Life of a company: accounts (Companies House, GOV.UK)",
+     "u": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts/life-of-a-company-part-1-accounts"
+    },
+    {
+     "t": "What is commercial property yield? (LoopNet UK)",
+     "u": "https://www.loopnet.co.uk/commercial-property-guides/investing/what-is-commercial-property-yield"
+    }
+   ]
   }
  ]
 }
