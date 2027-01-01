@@ -1723,6 +1723,63 @@
      "u": "https://www.loopnet.co.uk/commercial-property-guides/investing/what-is-commercial-property-yield"
     }
    ]
+  },
+  {
+   "id": "2027-01-01-investor-let-shop",
+   "date": "2027-01-01",
+   "t": "An investor calls about a let shop",
+   "sub": "Qualify the buyer, give the numbers, agree the next step",
+   "why": "Small let shops sell to local investors who ring off a board or a portal. The ones who buy know the rent, the lease and the tax before they view. If you can give the yield, the stamp duty and the VAT position on the first call, you sound like the agent to deal with and you find out fast if they can proceed.",
+   "points": [
+    "The made-up case: a freehold shop in a Staffordshire market town, let to a local business at \u00a314,000 a year, on the market at \u00a3185,000. The caller says he has bought two flats before but never a shop.",
+    "Start with the facts he will be judged on: the rent, when the lease ends, any break or rent review, who the tenant is and how long they have traded. Then give the gross yield: \u00a314,000 divided by \u00a3185,000 is about 7.6%. Say it is before buying costs, as the net yield will be lower.",
+    "Stamp duty on a non-residential freehold is charged in slices: 0% up to \u00a3150,000, 2% from \u00a3150,001 to \u00a3250,000 and 5% above \u00a3250,000. At \u00a3185,000 that is 2% of \u00a335,000, so \u00a3700.",
+    "Ask whether the seller has opted to tax the building. If so, VAT is added to the price unless the sale is a transfer of a going concern. A let building can be sold as a going concern with no VAT if the buyer carries on the same letting business, is or becomes VAT registered, and opts to tax and tells HMRC in writing by the relevant date.",
+    "For that relief the buyer must also declare to the seller that his option to tax will not be disapplied by the anti-avoidance rules. This is for the solicitors and accountants to confirm, but raising it early stops a late shock over VAT on top of the price.",
+    "Qualify before you send the pack: cash or mortgage, is a lender already talking to him, is he VAT registered, who will buy it (him, a company or a pension scheme), and how soon he could exchange. Close for a clear next step: a viewing with the lease and rent figures sent first, and any offer in writing with proof of funds."
+   ],
+   "say": [
+    "\"It's let at fourteen thousand a year, so at the asking price that's about a seven and a half per cent gross yield, before your costs.\"",
+    "\"The seller has opted to tax, so it will need to go through as a going concern to avoid VAT on the price. Are you VAT registered, or would you be happy to register?\""
+   ],
+   "ask": [
+    "Would you be buying with cash or a mortgage, and have you spoken to a lender yet?",
+    "Would you buy it yourself, through a company or through a pension?",
+    "Are you VAT registered, or would you register to buy it?",
+    "If the lease and figures suit you, how soon could you view and make an offer?"
+   ],
+   "cards": [
+    [
+     "What is the gross yield on a shop let at \u00a314,000 a year and priced at \u00a3185,000?",
+     "About 7.6%, before buying costs."
+    ],
+    [
+     "What are the SDLT slices for a non-residential freehold?",
+     "0% up to \u00a3150,000, 2% from \u00a3150,001 to \u00a3250,000, 5% above \u00a3250,000."
+    ],
+    [
+     "What stamp duty is due on a \u00a3185,000 commercial freehold?",
+     "\u00a3700: 2% of the \u00a335,000 above \u00a3150,000."
+    ],
+    [
+     "When is no VAT charged on a let building that has been opted to tax?",
+     "When it is sold as a transfer of a going concern and the conditions are met."
+    ],
+    [
+     "What must the buyer do about the option to tax for a going concern sale?",
+     "Opt to tax, tell HMRC in writing by the relevant date, and declare to the seller it will not be disapplied."
+    ]
+   ],
+   "sources": [
+    {
+     "t": "Stamp Duty Land Tax: non-residential and mixed rates (GOV.UK)",
+     "u": "https://www.gov.uk/stamp-duty-land-tax/nonresidential-and-mixed-rates"
+    },
+    {
+     "t": "Transfer a business as a going concern and VAT (VAT Notice 700/9, HMRC)",
+     "u": "https://www.gov.uk/guidance/transfer-a-business-as-a-going-concern-and-vat-notice-7009"
+    }
+   ]
   }
  ]
 }
